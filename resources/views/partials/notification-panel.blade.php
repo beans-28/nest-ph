@@ -84,11 +84,18 @@ window.NestNotifPanel = (function(){
     const { bell, badge } = opts;
     let items = [], filter = 'all', error = null;
 
+    // Show the last known count straight away so the badge doesn't blink
+    // off on every page change; the real count replaces it once loaded.
+    const BADGE_KEY = 'nestph_badge_' + opts.prefix;
+    const cached = sessionStorage.getItem(BADGE_KEY);
+    if(cached && cached !== '0'){ badge.textContent = cached; badge.hidden = false; }
+
     function updateBadge(){
       const unread = items.filter(i => !i.read).length;
       const max = opts.badgeMax || 99;
       badge.textContent = unread > max ? max + '+' : String(unread);
       badge.hidden = unread === 0;
+      if(!error) sessionStorage.setItem(BADGE_KEY, badge.textContent);
       bell.setAttribute('aria-label', unread ? `Notifications, ${unread} unread` : 'Notifications');
       markAll.disabled = unread === 0;
     }
