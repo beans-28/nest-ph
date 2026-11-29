@@ -58,11 +58,26 @@
     },
   });
 
-  document.addEventListener('DOMContentLoaded', () => {
+  // Move the bell into the top bar the moment the top bar exists, rather
+  // than after the whole page has loaded, so it never pops in late.
+  function placeBell(final){
     const right = document.querySelector('.topbar-right');
-    if(!right) return;
-    right.insertBefore(bell, right.querySelector('.topbar-icon'));
+    if(!right) return false;
+    if(bell.parentNode === right) return true;
+    // Wait until the top bar is fully read (something comes after it).
+    if(!final && !right.closest('.topbar')?.nextElementSibling) return false;
+    // Just before the profile icon / profile menu, whichever is there.
+    right.insertBefore(bell, right.querySelector('#profileMenu, .topbar-icon:not(.admin-bell):not(.notif-bell)'));
     bell.hidden = false;
+    return true;
+  }
+  if(!placeBell()){
+    const watch = new MutationObserver(() => { if(placeBell()) watch.disconnect(); });
+    watch.observe(document.documentElement, { childList: true, subtree: true });
+    document.addEventListener('DOMContentLoaded', () => watch.disconnect());
+  }
+  document.addEventListener('DOMContentLoaded', () => {
+    if(!placeBell(true)) return; // e.g. a page with no top bar
     load();
     // 30s: a Critical ticket must be answered within 5 minutes.
     setInterval(() => { if(!document.hidden) load(); }, 30000);

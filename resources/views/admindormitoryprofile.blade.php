@@ -35,8 +35,7 @@
      this page deliberately customizes them (different topbar-icon look,
      tighter .content padding, and a reduced .page-head margin-bottom to
      make room for .page-sub) — see admin-css migration notes. */
-  .topbar-icon{ width:34px; height:34px; border-radius:50%; background:#eeeeee; display:flex; align-items:center; justify-content:center; color:var(--green-accent); }
-  .topbar-icon svg{ width:17px; height:17px; }
+  /* (Its own .topbar-icon look was removed so the bell matches every other page.) */
 
   .page-sub{ font-size:12.5px; color:var(--text-mid); margin:0 0 22px 46px; }
 

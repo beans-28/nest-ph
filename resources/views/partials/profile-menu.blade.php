@@ -83,15 +83,25 @@
   const btn = document.getElementById('profileMenuBtn');
   const panel = document.getElementById('profileMenuPanel');
 
-  document.addEventListener('DOMContentLoaded', () => {
+  // Swap in the profile menu as soon as the top bar is fully read, not
+  // after the whole page loads, so it doesn't pop in late.
+  function placeMenu(final){
     const right = document.querySelector('.topbar-right');
-    if(!right) return; // no top bar: keep the sidebar's Log Out
+    if(!right) return false; // no top bar: keep the sidebar's Log Out
+    if(wrap.parentNode === right) return true;
+    if(!final && !right.closest('.topbar')?.nextElementSibling) return false;
     // Replace the old profile icon / avatar link (not the notification bell).
     right.querySelectorAll('.topbar-icon:not(.admin-bell):not(.notif-bell)').forEach(el => el.remove());
     right.appendChild(wrap);
     wrap.hidden = false;
     document.body.classList.add('has-profile-menu');
-  });
+    return true;
+  }
+  if(!placeMenu()){
+    const watch = new MutationObserver(() => { if(placeMenu()) watch.disconnect(); });
+    watch.observe(document.documentElement, { childList: true, subtree: true });
+    document.addEventListener('DOMContentLoaded', () => { watch.disconnect(); placeMenu(true); });
+  }
 
   const close = () => { panel.classList.remove('open'); btn.setAttribute('aria-expanded', 'false'); };
   btn.addEventListener('click', (e) => {
