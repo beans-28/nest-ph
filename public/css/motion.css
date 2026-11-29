@@ -90,3 +90,13 @@ button:not(:disabled):active, .btn:not(:disabled):active{ scale: .97; }
   .login-error.visible, .field-error.visible, .form-error.visible{ animation-name: nm-fade; }
   button:not(:disabled):active, .btn:not(:disabled):active{ scale: none; }
 }
+
+/* ---------- Keep the sidebar + top bar still between pages ----------
+   Naming them takes them out of the page fade above, so only the main
+   content animates. animation:none = they swap instantly, no flicker. */
+#sidebar{ view-transition-name: nest-sidebar; }
+.topbar{ view-transition-name: nest-topbar; }
+::view-transition-group(nest-sidebar),
+::view-transition-group(nest-topbar),
+::view-transition-old(nest-sidebar), ::view-transition-new(nest-sidebar),
+::view-transition-old(nest-topbar),  ::view-transition-new(nest-topbar){ animation: none; }
