@@ -750,9 +750,28 @@ class ApplicationController extends Controller
         $applications = Application::with([
             'bed:id,room_id,bed_label,status',
             'bed.room:id,room_no,room_type,monthly_rate',
-        ])->latest()->get()->map(function ($application) {
-            $returning = $this->findReturningTenant($application);
-            $current = $application->email ? $this->findCurrentTenantByEmail($application->email) : null;
+        ])->latest()->get();
+
+        // Load the tenants we match against ONCE, instead of 2-3 database
+        // queries per application (that made this page much slower than the
+        // rest). Same rules as findReturningTenant / findCurrentTenantByEmail.
+        $cols = ['id', 'first_name', 'last_name', 'email', 'contact_number', 'status'];
+        $inactive = Tenant::where('status', 'inactive')->get($cols);
+        $inactiveByEmail = $inactive->filter(fn ($t) => $t->email)
+            ->groupBy(fn ($t) => strtolower($t->email))->map->first();
+        $inactiveByPhoneName = $inactive->filter(fn ($t) => $t->contact_number && $t->last_name)
+            ->groupBy(fn ($t) => $t->contact_number.'|'.strtolower($t->last_name))->map->first();
+        $currentByEmail = Tenant::whereIn('status', ['active', 'pending_move_in_payment'])
+            ->whereNotNull('email')->get($cols)
+            ->groupBy(fn ($t) => strtolower($t->email))->map->first();
+
+        $applications = $applications->map(function ($application) use ($inactiveByEmail, $inactiveByPhoneName, $currentByEmail) {
+            $email = $application->email ? strtolower($application->email) : null;
+            $returning = ($email ? $inactiveByEmail->get($email) : null)
+                ?? (($application->contact_number && $application->last_name)
+                    ? $inactiveByPhoneName->get($application->contact_number.'|'.strtolower($application->last_name))
+                    : null);
+            $current = $email ? $currentByEmail->get($email) : null;
 
             return [
                 'id' => $application->id,
