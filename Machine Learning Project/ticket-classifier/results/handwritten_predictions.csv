@@ -1,0 +1,27 @@
+text,real,predicted,confidence,correct
+"Outlet Walang usok pero mainit yung outlet sa tabi ng kama ko, natatakot ako gamitin.",electrical_issue,electrical_issue,0.265,True
+Ilaw Ayaw bumukas ng ilaw sa CR kahit bago yung bumbilya.,electrical_issue,electrical_issue,0.222,True
+Paid already Nagsend na po ako ng bayad kahapon pero unpaid pa rin sa app.,billing_payment_concern,billing_payment_concern,0.239,True
+Bill Why is my electricity share bigger than my roommates?,billing_payment_concern,billing_payment_concern,0.267,True
+"Tubig Sobrang hina ng tubig, halos patak lang sa gripo.",plumbing_water_emergency,plumbing_water_emergency,0.357,True
+Toilet The toilet won't stop running after flushing.,plumbing_water_emergency,plumbing_water_emergency,0.225,True
+Pinto Nasira po yung lock ng main door kaya kahit sino nakakapasok.,security_concern,security_concern,0.375,True
+Missing phone Someone took my phone from the charging area in the lobby.,security_concern,noise_roommate_concern,0.129,False
+Kisame May bitak na po sa kisame at may tubig na tumutulo.,structural_damage,structural_damage,0.399,True
+Wall crack The crack on the wall near my window keeps getting longer.,structural_damage,structural_damage,0.222,True
+Stairs Walang ilaw sa hagdan at may nadulas na kanina.,safety_security,safety_security,0.187,True
+Exit blocked Somebody parked a motorcycle in front of the emergency exit.,safety_security,safety_security,0.434,True
+Amoy sunog May amoy sunog galing sa kusina at may konting usok.,fire_safety_hazard,fire_safety_hazard,0.294,True
+Extinguisher There's no fire extinguisher anywhere on the 2nd floor.,fire_safety_hazard,fire_safety_hazard,0.243,True
+"Aircon Hindi na lumalamig yung aircon, hangin lang lumalabas.",maintenance_repairs,maintenance_repairs,0.192,True
+Cabinet The cabinet door fell off its hinges.,maintenance_repairs,maintenance_repairs,0.3,True
+Internet The internet is down on our floor again.,facilities_amenities,safety_security,0.172,False
+Laundry Sira po yung washing machine sa laundry area.,facilities_amenities,facilities_amenities,0.435,True
+Lease I want to extend my lease for three more months.,administrative_leasing_concern,administrative_leasing_concern,0.293,True
+Lilipat Pwede po ba ako lumipat ng room next month?,administrative_leasing_concern,administrative_leasing_concern,0.332,True
+Login I keep getting an error when I try to log in to the portal.,account_access_issue,account_access_issue,0.382,True
+Password Paano po ma-reset yung password ko? Hindi ko maalala.,account_access_issue,account_access_issue,0.473,True
+Maingay Ang ingay ng kabilang kwarto tuwing gabi hanggang madaling araw.,noise_roommate_concern,noise_roommate_concern,0.318,True
+Roommate My roommate keeps eating my food without asking.,noise_roommate_concern,noise_roommate_concern,0.432,True
+Suggestion Sana po magkaroon ng mas maraming upuan sa study area.,suggestion_feedback,suggestion_feedback,0.323,True
+Thanks Thank you to the maintenance team for fixing our aircon so fast!,suggestion_feedback,suggestion_feedback,0.18,True

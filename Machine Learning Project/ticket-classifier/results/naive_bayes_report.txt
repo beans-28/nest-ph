@@ -1,0 +1,19 @@
+                                precision    recall  f1-score   support
+
+          account_access_issue       0.70      0.82      0.76        17
+administrative_leasing_concern       0.80      0.94      0.86        17
+       billing_payment_concern       1.00      0.76      0.87        17
+              electrical_issue       0.88      0.82      0.85        17
+          facilities_amenities       0.87      0.76      0.81        17
+            fire_safety_hazard       0.81      1.00      0.89        17
+           maintenance_repairs       0.70      0.82      0.76        17
+        noise_roommate_concern       0.77      1.00      0.87        17
+      plumbing_water_emergency       1.00      0.82      0.90        17
+               safety_security       0.78      0.82      0.80        17
+              security_concern       0.92      0.65      0.76        17
+             structural_damage       1.00      0.82      0.90        17
+           suggestion_feedback       0.88      0.82      0.85        17
+
+                      accuracy                           0.84       221
+                     macro avg       0.85      0.84      0.84       221
+                  weighted avg       0.85      0.84      0.84       221

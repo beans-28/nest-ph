@@ -1,0 +1,5 @@
+Model,Test accuracy,Test precision,Test recall,Test F1,5-fold CV accuracy (mean),5-fold CV accuracy (std),Handwritten accuracy
+Multinomial Naive Bayes,0.8371,0.8533,0.8371,0.8374,0.8181,0.0180,0.9231
+Logistic Regression,0.8507,0.8641,0.8507,0.8496,0.8344,0.0193,0.9231
+Linear SVM,0.8733,0.8908,0.8733,0.8724,0.8552,0.0183,0.8846
+KNN (K=5),0.8100,0.8264,0.8100,0.8098,0.7475,0.0438,0.8077

@@ -1,0 +1,27 @@
+title,description,category
+Outlet,"Walang usok pero mainit yung outlet sa tabi ng kama ko, natatakot ako gamitin.",electrical_issue
+Ilaw,Ayaw bumukas ng ilaw sa CR kahit bago yung bumbilya.,electrical_issue
+Paid already,Nagsend na po ako ng bayad kahapon pero unpaid pa rin sa app.,billing_payment_concern
+Bill,Why is my electricity share bigger than my roommates?,billing_payment_concern
+Tubig,"Sobrang hina ng tubig, halos patak lang sa gripo.",plumbing_water_emergency
+Toilet,The toilet won't stop running after flushing.,plumbing_water_emergency
+Pinto,Nasira po yung lock ng main door kaya kahit sino nakakapasok.,security_concern
+Missing phone,Someone took my phone from the charging area in the lobby.,security_concern
+Kisame,May bitak na po sa kisame at may tubig na tumutulo.,structural_damage
+Wall crack,The crack on the wall near my window keeps getting longer.,structural_damage
+Stairs,Walang ilaw sa hagdan at may nadulas na kanina.,safety_security
+Exit blocked,Somebody parked a motorcycle in front of the emergency exit.,safety_security
+Amoy sunog,May amoy sunog galing sa kusina at may konting usok.,fire_safety_hazard
+Extinguisher,There's no fire extinguisher anywhere on the 2nd floor.,fire_safety_hazard
+Aircon,"Hindi na lumalamig yung aircon, hangin lang lumalabas.",maintenance_repairs
+Cabinet,The cabinet door fell off its hinges.,maintenance_repairs
+Internet,The internet is down on our floor again.,facilities_amenities
+Laundry,Sira po yung washing machine sa laundry area.,facilities_amenities
+Lease,I want to extend my lease for three more months.,administrative_leasing_concern
+Lilipat,Pwede po ba ako lumipat ng room next month?,administrative_leasing_concern
+Login,I keep getting an error when I try to log in to the portal.,account_access_issue
+Password,Paano po ma-reset yung password ko? Hindi ko maalala.,account_access_issue
+Maingay,Ang ingay ng kabilang kwarto tuwing gabi hanggang madaling araw.,noise_roommate_concern
+Roommate,My roommate keeps eating my food without asking.,noise_roommate_concern
+Suggestion,Sana po magkaroon ng mas maraming upuan sa study area.,suggestion_feedback
+Thanks,Thank you to the maintenance team for fixing our aircon so fast!,suggestion_feedback

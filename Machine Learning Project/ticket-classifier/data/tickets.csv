@@ -1,0 +1,1106 @@
+title,description,category,problem_id
+Floor tiles,Floor tiles has termites po.,structural_damage,structural_damage-en-2-5
+Saksakan,Walang kuryente po yung saksakan.,electrical_issue,electrical_issue-tl-0-0
+Roommate smells,"Hi, just reporting that hindi naliligo yung kasama ko sa kwarto, amoy na po.",noise_roommate_concern,noise_roommate_concern-13
+Water dispenser,"Good morning, our water dispenser closes too early. Pakicheck po.",facilities_amenities,facilities_amenities-en-3-5
+My locker,"Hi admin, my locker is broken and won't lock.",security_concern,security_concern-en-2-0
+No power in room,"Hi admin, walang kuryente sa room namin pero may kuryente sa iba.",electrical_issue,electrical_issue-5
+Water dispenser,Yung water dispenser namin walang signal since yesterday.,facilities_amenities,facilities_amenities-tl-3-4
+Light switch,"Pa-report lang po, the light switch is sparking.",electrical_issue,electrical_issue-en-2-1
+Room assignment,"Good morning, room assignment needs to be renewed. Pakicheck po.",administrative_leasing_concern,administrative_leasing_concern-en-2-0
+Saksakan,"Good evening po. saksakan, kumukurap-kurap. Salamat!",electrical_issue,electrical_issue-tl-0-2
+Cannot log in,"Ma'am/Sir, I can't log in to my NEST account, it says wrong password. Sana maayos agad.",account_access_issue,account_access_issue-0
+Rent increase notice,"Pa-report lang po, is the rent increasing next year.",administrative_leasing_concern,administrative_leasing_concern-12
+Sahig sa common area,"Hi, just reporting that sahig sa common area, delikado daanan.",safety_security,safety_security-tl-3-5
+Hagdan,Room 305 here. yung hagdan namin lumulubog na.,structural_damage,structural_damage-tl-4-2
+Bed frame,"Hello po, bed frame fell off. Thank you.",maintenance_repairs,maintenance_repairs-en-2-4
+Report,"Pa-report lang po, our roof is breaking apart.",structural_damage,structural_damage-en-3-4
+Unsafe walkway,May nakaharang na gamit sa daanan papunta sa exit.,safety_security,safety_security-2
+Stray dogs near gate,There are aggressive stray dogs near the gate at night.,safety_security,safety_security-6
+Request,My GCash payment has an extra penalty po.,billing_payment_concern,billing_payment_concern-en-1-4
+Balance question,"Hi, just reporting that magkano pa po ang balance ko for this month.",billing_payment_concern,billing_payment_concern-7
+Roommate plays loud music,Hello! my roommate plays loud music while I'm studying. Please advise.,noise_roommate_concern,noise_roommate_concern-1
+Bill ko sa kuryente,"Bill ko sa kuryente, hindi pa po na-confirm. Kailan po pwede maayos?",billing_payment_concern,billing_payment_concern-tl-2-0
+Hagdan,"Hi, just reporting that hagdan, tumutulo tuwing umuulan.",structural_damage,structural_damage-tl-4-1
+Clogged toilet,"Admin, barado po yung inidoro sa CR namin, pa-help naman po.",plumbing_water_emergency,plumbing_water_emergency-0
+Reset link not received,"Hello po, I did not receive the password reset email. Thank you.",account_access_issue,account_access_issue-2
+Resibo ko,"Pa-report lang po, resibo ko, may dagdag na multa.",billing_payment_concern,billing_payment_concern-tl-5-4
+Pet policy,"Hi, just reporting that pwede po ba mag-alaga ng pusa sa room.",administrative_leasing_concern,administrative_leasing_concern-13
+Lobby,Yung lobby namin sana may dagdag na mesa.,suggestion_feedback,suggestion_feedback-tl-2-0
+GCash reference number,Na-upload ko na po yung screenshot pero hindi pa rin confirmed since yesterday.,billing_payment_concern,billing_payment_concern-11
+First aid kit empty,Room 102 here. the first aid kit on our floor is empty.,safety_security,safety_security-3
+Thank you to staff,"Hello po, salamat po kay kuya guard, sobrang bait at helpful. Thank you.",suggestion_feedback,suggestion_feedback-2
+Report,"Hi po, the microwave in the pantry does not heat kanina pa.",facilities_amenities,facilities_amenities-6
+Improve the app,Room 305 here. it would help if the app showed my due date on the home page.,suggestion_feedback,suggestion_feedback-8
+Ceiling leak,"Hi po, may tumutulo po sa kisame tuwing malakas ang ulan kanina pa.",structural_damage,structural_damage-0
+Double charge,"Hi po, I was charged twice for this month's electricity bill kanina pa.",billing_payment_concern,billing_payment_concern-1
+Sparking outlet,The outlet sparked when I plugged in my charger.,electrical_issue,electrical_issue-1
+Profile photo upload,Room 2A here. ayaw mag-upload ng profile picture ko sa account.,account_access_issue,account_access_issue-13
+WiFi password,Hello! what is the new WiFi password for the 3rd floor. Please advise.,facilities_amenities,facilities_amenities-10
+Water stain on ceiling,"Pa-report lang po, may mantsa ng tubig at amag sa kisame.",structural_damage,structural_damage-5
+Page not loading,The dashboard page keeps loading and never opens.,account_access_issue,account_access_issue-7
+Lock ng pinto,"Hi, just reporting that lock ng pinto, hindi gumagana.",security_concern,security_concern-tl-0-4
+Ceiling leak,Hello! may tumutulo po sa kisame tuwing malakas ang ulan. Please advise.,structural_damage,structural_damage-0
+CCTV not working,The CCTV in the hallway seems to be off since yesterday.,security_concern,security_concern-5
+Fire alarm,"Admin, yung fire alarm namin hindi tumunog, pa-help naman po.",fire_safety_hazard,fire_safety_hazard-tl-3-3
+Resibo ko,Hello! yung resibo ko namin wala pa pong official receipt. Please advise.,billing_payment_concern,billing_payment_concern-tl-5-5
+Candles left burning,"Pa-report lang po, my roommate leaves candles burning when we sleep.",fire_safety_hazard,fire_safety_hazard-7
+Extension cord melted,Room 2A here. natunaw po yung extension cord na binigay sa room.,electrical_issue,electrical_issue-9
+Fire exit locked,"Hello po, naka-padlock po yung fire exit sa likod. Thank you.",fire_safety_hazard,fire_safety_hazard-12
+Request,"Hello po, socket near my bed keeps flickering. Thank you.",electrical_issue,electrical_issue-en-4-2
+Two accounts,"Admin, may dalawa po akong account, pa-merge po, pa-help naman po.",account_access_issue,account_access_issue-11
+Concern,"Room 204 here. nadulas po ako sa hagdan, kailangan po ng anti-slip.",safety_security,safety_security-12
+Upuan,"Hi po, upuan, maingay na kanina pa.",maintenance_repairs,maintenance_repairs-tl-4-3
+Cracked window glass,The window glass in our room is cracked. Kailan po pwede maayos?,structural_damage,structural_damage-11
+Help po,I did not receive the password reset email.,account_access_issue,account_access_issue-2
+Water dispenser,"Admin, water dispenser, sobrang bagal, pa-help naman po.",facilities_amenities,facilities_amenities-tl-3-0
+Contract renewal,"Ma'am/Sir, I would like to renew my contract for another six months. Sana maayos agad.",administrative_leasing_concern,administrative_leasing_concern-0
+Portal,"Hello! portal, hindi dumating. Please advise.",account_access_issue,account_access_issue-tl-2-3
+Verification code,"Good morning, hindi dumarating yung verification code sa email ko. Pakicheck po.",account_access_issue,account_access_issue-9
+No fire extinguisher,Good evening po. walang fire extinguisher sa 3rd floor. Salamat!,fire_safety_hazard,fire_safety_hazard-9
+App,Sana may lagayan ng bike po yung app.,suggestion_feedback,suggestion_feedback-tl-3-2
+Laundry area schedule,"Hi po, paano po yung schedule ng paggamit ng washing machine kanina pa.",facilities_amenities,facilities_amenities-7
+Laundry area schedule,Room 201 here. paano po yung schedule ng paggamit ng washing machine.,facilities_amenities,facilities_amenities-7
+Fire extinguisher expired,"Hi, just reporting that the fire extinguisher on our floor is already expired.",fire_safety_hazard,fire_safety_hazard-1
+Issue,Pwede po ba lumipat sa lower bunk. Kailan po pwede maayos?,administrative_leasing_concern,administrative_leasing_concern-9
+More plants,"Admin, suggestion lang po, lagyan ng plants yung rooftop, pa-help naman po.",suggestion_feedback,suggestion_feedback-3
+LPG tank leaking,"Hello po, the LPG tank in the kitchen is hissing. Thank you.",fire_safety_hazard,fire_safety_hazard-11
+Deposit ko,"Good morning, yung deposit ko namin may dagdag na multa. Pakicheck po.",billing_payment_concern,billing_payment_concern-tl-4-4
+Walkway outside,"Hi admin, our walkway outside is too dark at night.",safety_security,safety_security-en-5-0
+Gym equipment broken,Good evening po. the treadmill in the gym is broken. Salamat!,facilities_amenities,facilities_amenities-8
+Main gate left open,"Hi po, the main gate was left open all night kanina pa.",security_concern,security_concern-2
+Ceiling leak,May tumutulo po sa kisame tuwing malakas ang ulan po.,structural_damage,structural_damage-0
+Fire extinguisher,"Admin, our fire extinguisher is expired, pa-help naman po.",fire_safety_hazard,fire_safety_hazard-en-1-1
+Pet policy,Pwede po ba mag-alaga ng pusa sa room.,administrative_leasing_concern,administrative_leasing_concern-13
+The app,"Good morning, our the app should stay open longer. Pakicheck po.",suggestion_feedback,suggestion_feedback-en-3-4
+Request,"Pa-report lang po, sobrang bagal ng internet, hindi maka-attend ng online class.",facilities_amenities,facilities_amenities-1
+Survey idea,Maybe do a monthly survey so tenants can give feedback since yesterday.,suggestion_feedback,suggestion_feedback-13
+Account,Hello! our account is not being sent. Please advise.,account_access_issue,account_access_issue-en-0-4
+Conflict with roommate,"Ma'am/Sir, nag-away po kami ng roommate ko, pwede po ba kausapin kami. Sana maayos agad.",noise_roommate_concern,noise_roommate_concern-8
+Light bulb busted,Pundido po yung ilaw sa kwarto namin. Kailan po pwede maayos?,electrical_issue,electrical_issue-2
+Electric fan,Room 101 here. yung electric fan namin ayaw gumana.,maintenance_repairs,maintenance_repairs-tl-1-0
+Water dispenser empty,Room 2A here. walang laman yung water dispenser sa lobby.,facilities_amenities,facilities_amenities-4
+Curfew rule,"Hi, just reporting that our curfew rule needs to be renewed.",administrative_leasing_concern,administrative_leasing_concern-en-4-0
+Water dispenser,The water dispenser is not working.,facilities_amenities,facilities_amenities-en-3-1
+Password ko,"Admin, hindi dumating po yung password ko, pa-help naman po.",account_access_issue,account_access_issue-tl-1-3
+Loose wiring,"Hello po, may nakalawit na wire malapit sa switch ng ilaw. Thank you.",electrical_issue,electrical_issue-7
+Faucet,"Pa-report lang po, the faucet is clogged.",plumbing_water_emergency,plumbing_water_emergency-en-1-1
+Longer kitchen hours,Sana po open ang kitchen hanggang 11 PM.,suggestion_feedback,suggestion_feedback-11
+Emergency light not working,"Good morning, hindi gumagana yung emergency light sa hagdan. Pakicheck po.",safety_security,safety_security-4
+Help po,"Hi, just reporting that umaapaw po yung gripo.",plumbing_water_emergency,plumbing_water_emergency-tl-1-3
+Broken glass in common area,"Good morning, there is broken glass on the floor of the lounge. Pakicheck po.",safety_security,safety_security-9
+Ilaw,"Hi po, laging nagti-trip po yung ilaw kanina pa.",electrical_issue,electrical_issue-tl-1-3
+Upuan,Room 102 here. yung upuan namin kailangan palitan.,maintenance_repairs,maintenance_repairs-tl-4-5
+Extend stay,Mag-e-extend po ako ng isang buwan pa.,administrative_leasing_concern,administrative_leasing_concern-11
+Help po,"Hello po, there is a strong burning smell coming from the kitchen. Thank you.",fire_safety_hazard,fire_safety_hazard-3
+Flames from stove,"Hi admin, nagkaapoy po yung kalan sa common kitchen.",fire_safety_hazard,fire_safety_hazard-13
+Window won't close,Room 101 here. the sliding window is hard to close and gets stuck.,maintenance_repairs,maintenance_repairs-11
+Lobby,"Hi po, the lobby should have a schedule board kanina pa.",suggestion_feedback,suggestion_feedback-en-2-5
+Curfew rule,Hello! the curfew rule needs clarification. Please advise.,administrative_leasing_concern,administrative_leasing_concern-en-4-4
+Curfew,"Hi admin, curfew, gusto ko po i-renew.",administrative_leasing_concern,administrative_leasing_concern-tl-4-0
+Wall paint peeling with moisture,"Hi po, the wall is wet and the paint is bubbling and peeling kanina pa.",structural_damage,structural_damage-7
+Request,"Good morning, the kitchen sink is clogged and water won't drain. Pakicheck po.",plumbing_water_emergency,plumbing_water_emergency-5
+Study area,"Hello po, the study area closes too early. Thank you.",facilities_amenities,facilities_amenities-en-5-5
+Aircon not cooling,"Ma'am/Sir, the aircon blows air but it is not cold anymore. Sana maayos agad.",maintenance_repairs,maintenance_repairs-0
+Ilaw,Room 305 here. nag-spark po po yung ilaw.,electrical_issue,electrical_issue-tl-1-1
+Stranger in building,May hindi kilalang tao na pumasok sa building kagabi since yesterday.,security_concern,security_concern-3
+Conflict with roommate,"Nag-away po kami ng roommate ko, pwede po ba kausapin kami since yesterday.",noise_roommate_concern,noise_roommate_concern-8
+Verification code,"Pa-report lang po, yung verification code namin lagi akong nalo-logout.",account_access_issue,account_access_issue-tl-4-5
+Phone calls at night,"Hi admin, my roommate takes loud phone calls at 2 AM.",noise_roommate_concern,noise_roommate_concern-7
+Concern,"Hi po, I need to end my contract early because of work, what are the terms kanina pa.",administrative_leasing_concern,administrative_leasing_concern-6
+Blocked emergency exit,"Admin, the emergency exit door is blocked by boxes, pa-help naman po.",safety_security,safety_security-7
+Tenant portal,Our tenant portal is not working po.,account_access_issue,account_access_issue-en-2-1
+Shower,"Ma'am/Sir, our shower is clogged. Sana maayos agad.",plumbing_water_emergency,plumbing_water_emergency-en-3-1
+Bike parking,Can we have a bike rack near the gate po.,suggestion_feedback,suggestion_feedback-4
+Rooftop,"Rooftop, may nakaharang. Kailan po pwede maayos?",safety_security,safety_security-tl-4-2
+Mattress replacement,"Pakipalitan po yung kutson, lubog na sa gitna.",maintenance_repairs,maintenance_repairs-10
+Help po,"Hi, just reporting that kulang po yung sampayan sa rooftop.",facilities_amenities,facilities_amenities-9
+Bathroom flooding,The bathroom floor is flooding from the toilet po.,plumbing_water_emergency,plumbing_water_emergency-11
+Request,My GCash payment needs an official receipt since yesterday.,billing_payment_concern,billing_payment_concern-en-1-5
+Bayad ko sa renta,"Bayad ko sa renta, mali po ang halaga.",billing_payment_concern,billing_payment_concern-tl-0-2
+Kandado ng bintana,Yung kandado ng bintana namin sira at ayaw mag-lock since yesterday.,security_concern,security_concern-tl-3-0
+The kitchen,"Hi po, the kitchen would be nicer with plants kanina pa.",suggestion_feedback,suggestion_feedback-en-4-1
+Stairs damaged,Good evening po. sira na po yung isang baitang ng hagdan sa 2nd floor. Salamat!,structural_damage,structural_damage-6
+Sink,"Hello po, our sink has very low pressure. Thank you.",plumbing_water_emergency,plumbing_water_emergency-en-2-4
+Extend stay,Room 101 here. mag-e-extend po ako ng isang buwan pa.,administrative_leasing_concern,administrative_leasing_concern-11
+Lock ng pinto,"Hello! lock ng pinto, nabubuksan mula sa labas. Please advise.",security_concern,security_concern-tl-0-3
+CCTV camera,Our CCTV camera is broken and won't lock since yesterday.,security_concern,security_concern-en-4-0
+Concern,"Admin, may malaking bitak po yung kisame, pa-help naman po.",structural_damage,structural_damage-tl-0-0
+Lobby TV not working,"Hi admin, the TV in the lounge has no signal.",facilities_amenities,facilities_amenities-12
+Sahig sa common area,"Hello po, yung sahig sa common area namin walang railing. Thank you.",safety_security,safety_security-tl-3-4
+Leaking faucet,"Hi admin, the faucet in the bathroom keeps dripping.",plumbing_water_emergency,plumbing_water_emergency-2
+Pipe under the sink,"Pa-report lang po, pipe under the sink is leaking.",plumbing_water_emergency,plumbing_water_emergency-en-4-0
+Curtain rod,Curtain rod needs to be replaced. Kailan po pwede maayos?,maintenance_repairs,maintenance_repairs-en-5-5
+Study chair,"Good morning, our study chair fell off. Pakicheck po.",maintenance_repairs,maintenance_repairs-en-4-4
+Issue,"Admin, mabaho po yung lababo, pa-help naman po.",plumbing_water_emergency,plumbing_water_emergency-tl-2-5
+Help po,"Good evening po. brownout po sa buong second floor, yung ibang floor meron. Salamat!",electrical_issue,electrical_issue-11
+Mga tao sa hallway,"Admin, mga tao sa hallway, ginagamit gamit ko nang walang paalam, pa-help naman po.",noise_roommate_concern,noise_roommate_concern-tl-4-2
+Hole in ceiling,"Ma'am/Sir, there is a hole in the ceiling board above my bed. Sana maayos agad.",structural_damage,structural_damage-9
+Kabilang kwarto,Room 201 here. yung kabilang kwarto namin ginagamit gamit ko nang walang paalam.,noise_roommate_concern,noise_roommate_concern-tl-1-2
+Request,Mainit po yung saksakan kahit walang nakasaksak since yesterday.,electrical_issue,electrical_issue-6
+Water is dirty,"Admin, brown po yung lumalabas na tubig sa gripo, pa-help naman po.",plumbing_water_emergency,plumbing_water_emergency-10
+Mattress replacement,"Pakipalitan po yung kutson, lubog na sa gitna po.",maintenance_repairs,maintenance_repairs-10
+Sparking outlet,Room 102 here. the outlet sparked when I plugged in my charger.,electrical_issue,electrical_issue-1
+Burning smell,"Ma'am/Sir, there is a strong burning smell coming from the kitchen. Sana maayos agad.",fire_safety_hazard,fire_safety_hazard-3
+Shower,"Admin, our shower smells bad, pa-help naman po.",plumbing_water_emergency,plumbing_water_emergency-en-3-5
+Locker ko,"Ma'am/Sir, nanakaw po yung locker ko. Sana maayos agad.",security_concern,security_concern-tl-2-5
+Someone tried our door,"Pa-report lang po, may nagtry buksan yung pinto namin around 2 AM.",security_concern,security_concern-8
+Two accounts,"Ma'am/Sir, may dalawa po akong account, pa-merge po. Sana maayos agad.",account_access_issue,account_access_issue-11
+Smoke detector beeping,"Hi po, the smoke detector keeps beeping, battery might be low kanina pa.",fire_safety_hazard,fire_safety_hazard-2
+Issue,"Pa-report lang po, I need a certificate that I am staying here for my school.",administrative_leasing_concern,administrative_leasing_concern-10
+Water refilling station,Sana may water refilling station sa bawat floor. Kailan po pwede maayos?,suggestion_feedback,suggestion_feedback-6
+Pest control request,"Hi, just reporting that may ipis at daga po sa kwarto, pa-spray po.",maintenance_repairs,maintenance_repairs-13
+Help po,Hello! the WiFi is not working. Please advise.,facilities_amenities,facilities_amenities-en-0-1
+Slippery floor,"Hi po, laging basa at madulas yung sahig sa labas ng CR kanina pa.",safety_security,safety_security-5
+Laundry area schedule,"Admin, paano po yung schedule ng paggamit ng washing machine, pa-help naman po.",facilities_amenities,facilities_amenities-7
+Request,Good evening po. our stairs is breaking apart. Salamat!,structural_damage,structural_damage-en-4-4
+Slippery floor,"Hi, just reporting that laging basa at madulas yung sahig sa labas ng CR.",safety_security,safety_security-5
+CCTV camera,Our CCTV camera was left open overnight.,security_concern,security_concern-en-4-1
+Need repainting,The walls of our room need repainting. Kailan po pwede maayos?,maintenance_repairs,maintenance_repairs-9
+More outlets in study area,Hello! suggestion: add more outlets in the study area for laptops. Please advise.,suggestion_feedback,suggestion_feedback-12
+Smelly drain,The drain smells like sewage.,plumbing_water_emergency,plumbing_water_emergency-13
+LPG tank,"Pa-report lang po, our LPG tank is expired.",fire_safety_hazard,fire_safety_hazard-en-4-1
+Certificate of residency,"Hi admin, I need a certificate that I am staying here for my school.",administrative_leasing_concern,administrative_leasing_concern-10
+Request,My water bill was charged twice.,billing_payment_concern,billing_payment_concern-en-3-1
+Report,Room 201 here. our lease agreement needs to be moved earlier.,administrative_leasing_concern,administrative_leasing_concern-en-1-3
+Guest policy,"Pa-report lang po, the guest policy needs to be moved earlier.",administrative_leasing_concern,administrative_leasing_concern-en-5-3
+Aircon remote missing,"Good evening po. sira yung remote ng aircon, hindi ma-adjust. Salamat!",maintenance_repairs,maintenance_repairs-12
+Issue,Good evening po. the common area floor is unsafe to walk on. Salamat!,safety_security,safety_security-en-3-5
+Staircase,Good evening po. staircase is too dark at night. Salamat!,safety_security,safety_security-en-1-0
+Smoke in hallway,"Hi admin, may usok sa hallway, parang may nasusunog.",fire_safety_hazard,fire_safety_hazard-0
+Request,"Ma'am/Sir, yung drain sa banyo namin umaapaw. Sana maayos agad.",plumbing_water_emergency,plumbing_water_emergency-tl-5-3
+Request,I did not receive the password reset email since yesterday.,account_access_issue,account_access_issue-2
+Contract,"Hello po, contract has my name misspelled. Thank you.",administrative_leasing_concern,administrative_leasing_concern-en-0-1
+Water heater not working,"Hello po, walang mainit na tubig sa shower, yung heater ayaw gumana. Thank you.",plumbing_water_emergency,plumbing_water_emergency-12
+Help po,"Hi po, lobby should show my due date kanina pa.",suggestion_feedback,suggestion_feedback-en-2-3
+Outlet,"Admin, outlet has no power, pa-help naman po.",electrical_issue,electrical_issue-en-0-0
+Fall hazard on stairs,"Ma'am/Sir, the stairs are slippery and there is no handrail on one side. Sana maayos agad.",safety_security,safety_security-0
+No evacuation map,Walang evacuation plan na nakapaskil sa floor namin since yesterday.,safety_security,safety_security-10
+My bunkmate,"Admin, my bunkmate uses my things without asking, pa-help naman po.",noise_roommate_concern,noise_roommate_concern-en-3-2
+Hallway,"Pa-report lang po, madulas at may nadulas na po yung hallway.",safety_security,safety_security-tl-0-1
+Emergency exit,Sobrang dilim sa gabi po yung emergency exit.,safety_security,safety_security-tl-2-0
+Issue,"Admin, gusto ko po iusog po yung kontrata, pa-help naman po.",administrative_leasing_concern,administrative_leasing_concern-tl-0-3
+Outlet not working,Room 2A here. the outlet beside my bed has no power.,electrical_issue,electrical_issue-0
+Study area lights,Good evening po. can the study area stay open until midnight. Salamat!,facilities_amenities,facilities_amenities-5
+Report,Hello! how about a movie night for tenants once a month. Please advise.,suggestion_feedback,suggestion_feedback-7
+Room assignment,"Hi, just reporting that the room assignment I want to ask about.",administrative_leasing_concern,administrative_leasing_concern-en-2-5
+Roommate ko,"Roommate ko, nagdadala ng bisita sa gabi po.",noise_roommate_concern,noise_roommate_concern-tl-0-3
+Cabinet door,Hello! the cabinet door is broken. Please advise.,maintenance_repairs,maintenance_repairs-en-3-1
+Main gate,"Ma'am/Sir, yung main gate namin naiwang bukas buong gabi. Sana maayos agad.",security_concern,security_concern-tl-1-1
+Report,Room 101 here. may nambabastos sa labas ng boarding house tuwing gabi.,safety_security,safety_security-8
+No water,Walang tubig sa CR since this morning since yesterday.,plumbing_water_emergency,plumbing_water_emergency-1
+Low water pressure,"Ma'am/Sir, mahina po ang tulo ng tubig sa shower tuwing umaga. Sana maayos agad.",plumbing_water_emergency,plumbing_water_emergency-4
+WiFi password,What is the new WiFi password for the 3rd floor. Kailan po pwede maayos?,facilities_amenities,facilities_amenities-10
+Outlet not working,Hello! the outlet beside my bed has no power. Please advise.,electrical_issue,electrical_issue-0
+Moving out notice,"Good evening po. magbibigay na po ako ng notice, aalis na po ako next month. Salamat!",administrative_leasing_concern,administrative_leasing_concern-1
+App,"Pa-report lang po, sana bukas nang mas matagal po yung app.",suggestion_feedback,suggestion_feedback-tl-3-4
+Kandado ng bintana,Hello! hindi gumagana po yung kandado ng bintana. Please advise.,security_concern,security_concern-tl-3-4
+Roommate ko,"Hi po, sobrang ingay sa gabi po yung roommate ko kanina pa.",noise_roommate_concern,noise_roommate_concern-tl-0-0
+Pest control request,"May ipis at daga po sa kwarto, pa-spray po.",maintenance_repairs,maintenance_repairs-13
+Socket burned smell,May amoy sunog sa saksakan malapit sa study table since yesterday.,electrical_issue,electrical_issue-12
+App login,Good evening po. our app login never arrived. Salamat!,account_access_issue,account_access_issue-en-5-3
+Bed frame broken,"Pa-report lang po, the bed frame is broken and the mattress is sagging.",maintenance_repairs,maintenance_repairs-2
+My rent payment,Hello! my rent payment needs an official receipt. Please advise.,billing_payment_concern,billing_payment_concern-en-0-5
+Kitchen,Good evening po. the kitchen is expired. Salamat!,fire_safety_hazard,fire_safety_hazard-en-0-1
+Room transfer request,Hello! can I transfer to a room with fewer bedspacers. Please advise.,administrative_leasing_concern,administrative_leasing_concern-2
+Request,"Ma'am/Sir, may late fee po ako kahit on time naman ako nagbayad. Sana maayos agad.",billing_payment_concern,billing_payment_concern-4
+The people in the hallway,Hello! our the people in the hallway shouts during quiet hours. Please advise.,noise_roommate_concern,noise_roommate_concern-en-4-4
+Clogged toilet,"Good morning, barado po yung inidoro sa CR namin. Pakicheck po.",plumbing_water_emergency,plumbing_water_emergency-0
+Fire alarm,"Hello po, yung fire alarm namin tunog nang tunog. Thank you.",fire_safety_hazard,fire_safety_hazard-tl-3-2
+Issue,"Hi po, is the rent increasing next year kanina pa.",administrative_leasing_concern,administrative_leasing_concern-12
+Mga tao sa hallway,"Admin, yung mga tao sa hallway namin nagdadala ng bisita sa gabi, pa-help naman po.",noise_roommate_concern,noise_roommate_concern-tl-4-3
+Shower head broken,"Hello po, the shower head is broken and sprays everywhere. Thank you.",plumbing_water_emergency,plumbing_water_emergency-8
+Electric bill too high,"Hello! ang laki po ng singil sa kuryente ngayong buwan, pa-explain po. Please advise.",billing_payment_concern,billing_payment_concern-6
+Report,"Good morning, my invoice has an extra penalty. Pakicheck po.",billing_payment_concern,billing_payment_concern-en-5-4
+LPG tank leaking,The LPG tank in the kitchen is hissing. Kailan po pwede maayos?,fire_safety_hazard,fire_safety_hazard-11
+Rooftop,"Hi, just reporting that our rooftop should show my due date.",suggestion_feedback,suggestion_feedback-en-1-3
+Notifications not showing,"Hi, just reporting that I don't get notifications on my account anymore.",account_access_issue,account_access_issue-12
+Issue,Our study area should stay open longer po.,suggestion_feedback,suggestion_feedback-en-0-4
+Fire extinguisher,"Pa-report lang po, hindi tumunog po yung fire extinguisher.",fire_safety_hazard,fire_safety_hazard-tl-1-3
+Stranger in building,"Good morning, may hindi kilalang tao na pumasok sa building kagabi. Pakicheck po.",security_concern,security_concern-3
+Smoke detector,Good evening po. tunog nang tunog po yung smoke detector. Salamat!,fire_safety_hazard,fire_safety_hazard-tl-2-2
+Lobby,"Lobby, sana makita ang due date. Kailan po pwede maayos?",suggestion_feedback,suggestion_feedback-tl-2-3
+Suspicious person outside,Good evening po. there is a suspicious man waiting outside the gate every night. Salamat!,security_concern,security_concern-13
+Ceiling is sagging,"Hi, just reporting that lumulubog na po yung kisame sa may sulok ng room.",structural_damage,structural_damage-3
+Window latch,The window latch was stolen.,security_concern,security_concern-en-3-5
+WiFi,"Hi, just reporting that our WiFi is very slow.",facilities_amenities,facilities_amenities-en-0-0
+Report,My locker can be opened from outside.,security_concern,security_concern-en-2-3
+Window latch broken,"Hello po, the window latch is broken, anyone can open it from outside. Thank you.",security_concern,security_concern-9
+Fire alarm,The fire alarm is expired. Kailan po pwede maayos?,fire_safety_hazard,fire_safety_hazard-en-3-1
+Water bill computation,Good evening po. paano po kinompute yung water bill namin sa room. Salamat!,billing_payment_concern,billing_payment_concern-9
+Bayad ko sa renta,"Pa-report lang po, yung bayad ko sa renta namin na-reject po.",billing_payment_concern,billing_payment_concern-tl-0-3
+Wrong amount on bill,"Hi po, the amount on my bill is higher than what we agreed on kanina pa.",billing_payment_concern,billing_payment_concern-2
+Walkway outside,"Hi admin, walkway outside is blocked by boxes.",safety_security,safety_security-en-5-2
+Laundry area,"Hi, just reporting that laundry area, sana bukas nang mas matagal.",suggestion_feedback,suggestion_feedback-tl-5-4
+Concern,"Room 2A here. puno na po yung ref sa common kitchen, pakilinis.",facilities_amenities,facilities_amenities-3
+Need more drying racks,"Hi admin, kulang po yung sampayan sa rooftop.",facilities_amenities,facilities_amenities-9
+Issue,Ayaw gumana po yung reset email po.,account_access_issue,account_access_issue-tl-3-1
+Help po,Yung bill ko sa kuryente namin may dagdag na multa. Kailan po pwede maayos?,billing_payment_concern,billing_payment_concern-tl-2-4
+Penalty on my account,"Ma'am/Sir, there is a penalty charge on my account that I don't understand. Sana maayos agad.",billing_payment_concern,billing_payment_concern-12
+Roommate plays loud music,"Hi, just reporting that my roommate plays loud music while I'm studying.",noise_roommate_concern,noise_roommate_concern-1
+Stairs,Stairs is sagging.,structural_damage,structural_damage-en-4-2
+Concern,"Good morning, contract needs to be renewed. Pakicheck po.",administrative_leasing_concern,administrative_leasing_concern-en-0-0
+Common CR dirty,"Ma'am/Sir, marumi po yung common CR, pa-schedule po ng cleaning. Sana maayos agad.",facilities_amenities,facilities_amenities-13
+Kurtina,Yung kurtina namin maingay na.,maintenance_repairs,maintenance_repairs-tl-5-3
+Compliment,"Very happy with the place, thank you for the quick repairs. Kailan po pwede maayos?",suggestion_feedback,suggestion_feedback-10
+Password,Password keeps showing an error since yesterday.,account_access_issue,account_access_issue-en-1-2
+Blocked emergency exit,The emergency exit door is blocked by boxes since yesterday.,safety_security,safety_security-7
+Socket burned smell,May amoy sunog sa saksakan malapit sa study table since yesterday.,electrical_issue,electrical_issue-12
+Snoring roommate,Hello! sobrang lakas humilik ng kasama ko sa kwarto. Please advise.,noise_roommate_concern,noise_roommate_concern-5
+Request,Good evening po. the account is not working. Salamat!,account_access_issue,account_access_issue-en-0-1
+My roommate,"Hi, just reporting that my roommate shouts during quiet hours.",noise_roommate_concern,noise_roommate_concern-en-0-4
+Light bulb busted,"Good morning, pundido po yung ilaw sa kwarto namin. Pakicheck po.",electrical_issue,electrical_issue-2
+Kandado ng bintana,"Admin, yung kandado ng bintana namin nabubuksan mula sa labas, pa-help naman po.",security_concern,security_concern-tl-3-3
+CCTV camera,The CCTV camera is not working since yesterday.,security_concern,security_concern-en-4-4
+Roommate brings visitors,"Hi po, my roommate keeps bringing friends late at night kanina pa.",noise_roommate_concern,noise_roommate_concern-4
+Verification code,"Hi, just reporting that our verification code never arrived.",account_access_issue,account_access_issue-en-4-3
+Washing machine broken,Good evening po. the washing machine in the laundry area won't spin. Salamat!,facilities_amenities,facilities_amenities-2
+Aircon,"Hi admin, yung aircon namin kailangan palitan.",maintenance_repairs,maintenance_repairs-tl-0-5
+Kitchen ref is full,"Puno na po yung ref sa common kitchen, pakilinis. Kailan po pwede maayos?",facilities_amenities,facilities_amenities-3
+Balance question,"Pa-report lang po, magkano pa po ang balance ko for this month.",billing_payment_concern,billing_payment_concern-7
+Gate access card,Our gate access card was forced open. Kailan po pwede maayos?,security_concern,security_concern-en-5-2
+Lost key,"Admin, nawala ko po yung susi ng kwarto, pa-duplicate po, pa-help naman po.",security_concern,security_concern-1
+Curtain rod fell,"Admin, nahulog po yung kurtina at yung rod, pa-help naman po.",maintenance_repairs,maintenance_repairs-7
+Concern,Hello! pwede po ba lumipat sa lower bunk. Please advise.,administrative_leasing_concern,administrative_leasing_concern-9
+Issue,"Admin, the aircon blows air but it is not cold anymore, pa-help naman po.",maintenance_repairs,maintenance_repairs-0
+Washing machine,"Hello po, walang signal po yung washing machine. Thank you.",facilities_amenities,facilities_amenities-tl-1-4
+Verification code,Hindi dumarating yung verification code sa email ko.,account_access_issue,account_access_issue-9
+Recycling bins,Hello! suggest ko po maglagay ng recycling bins. Please advise.,suggestion_feedback,suggestion_feedback-9
+Ceiling is sagging,Lumulubog na po yung kisame sa may sulok ng room po.,structural_damage,structural_damage-3
+Exposed wires,There are exposed wires near the bathroom light. Kailan po pwede maayos?,electrical_issue,electrical_issue-13
+Water dispenser,Hello! the water dispenser is empty. Please advise.,facilities_amenities,facilities_amenities-en-3-3
+Smoke detector,"Hello po, our smoke detector is leaking gas. Thank you.",fire_safety_hazard,fire_safety_hazard-en-2-4
+Request,"Good evening po. suggestion lang po, lagyan ng plants yung rooftop. Salamat!",suggestion_feedback,suggestion_feedback-3
+Outlet not working,The outlet beside my bed has no power. Kailan po pwede maayos?,electrical_issue,electrical_issue-0
+Common CR dirty,"Hi po, marumi po yung common CR, pa-schedule po ng cleaning kanina pa.",facilities_amenities,facilities_amenities-13
+Water refilling station,"Ma'am/Sir, sana may water refilling station sa bawat floor. Sana maayos agad.",suggestion_feedback,suggestion_feedback-6
+Notifications not showing,I don't get notifications on my account anymore since yesterday.,account_access_issue,account_access_issue-12
+Brownout in our floor,"Pa-report lang po, brownout po sa buong second floor, yung ibang floor meron.",electrical_issue,electrical_issue-11
+Password,Our password is not being sent. Kailan po pwede maayos?,account_access_issue,account_access_issue-en-1-4
+Rejected payment,"Bakit po na-reject yung payment ko, nagbayad naman po ako po.",billing_payment_concern,billing_payment_concern-3
+No power in room,"Hi, just reporting that walang kuryente sa room namin pero may kuryente sa iba.",electrical_issue,electrical_issue-5
+Bed frame,Hello! the bed frame needs to be replaced. Please advise.,maintenance_repairs,maintenance_repairs-en-2-5
+Faucet,"Admin, the faucet is overflowing, pa-help naman po.",plumbing_water_emergency,plumbing_water_emergency-en-1-3
+House rules clarification,"Hi, just reporting that what time is the curfew on weekends.",administrative_leasing_concern,administrative_leasing_concern-8
+Dark hallway,"Sobrang dilim sa hallway sa gabi, delikado maglakad.",safety_security,safety_security-1
+Pinto ng cabinet,Good evening po. kailangan palitan po yung pinto ng cabinet. Salamat!,maintenance_repairs,maintenance_repairs-tl-3-5
+Lababo,"Good morning, lababo, barado. Pakicheck po.",plumbing_water_emergency,plumbing_water_emergency-tl-2-1
+Mattress replacement,"Ma'am/Sir, pakipalitan po yung kutson, lubog na sa gitna. Sana maayos agad.",maintenance_repairs,maintenance_repairs-10
+Access card ko,Hello! naiwang bukas buong gabi po yung access card ko. Please advise.,security_concern,security_concern-tl-5-1
+Report,"Hi admin, may singaw ng gas po yung fire exit.",fire_safety_hazard,fire_safety_hazard-tl-5-4
+Kusina,"Hi admin, yung kusina namin naka-padlock.",fire_safety_hazard,fire_safety_hazard-tl-0-5
+Report,"Room 102 here. sobrang dilim sa hallway sa gabi, delikado maglakad.",safety_security,safety_security-1
+Main gate,Hello! nabubuksan mula sa labas po yung main gate. Please advise.,security_concern,security_concern-tl-1-3
+Change email,I want to change the email on my account po.,account_access_issue,account_access_issue-4
+Profile photo upload,Ayaw mag-upload ng profile picture ko sa account po.,account_access_issue,account_access_issue-13
+Barking dog next door,"Admin, may aso sa kabilang unit na tahol nang tahol, pa-help naman po.",noise_roommate_concern,noise_roommate_concern-11
+Outlet,"Pa-report lang po, outlet keeps flickering.",electrical_issue,electrical_issue-en-0-2
+Crack in wall,"Admin, there is a big crack forming on our bedroom wall, pa-help naman po.",structural_damage,structural_damage-1
+Lounge TV,"Pa-report lang po, lounge TV is not working.",facilities_amenities,facilities_amenities-en-4-1
+Conflict with roommate,"Pa-report lang po, nag-away po kami ng roommate ko, pwede po ba kausapin kami.",noise_roommate_concern,noise_roommate_concern-8
+Rooftop,"Hi po, rooftop is unsafe to walk on kanina pa.",safety_security,safety_security-en-4-5
+Socket near my bed,The socket near my bed is buzzing po.,electrical_issue,electrical_issue-en-4-5
+Early termination,"Good evening po. I need to end my contract early because of work, what are the terms. Salamat!",administrative_leasing_concern,administrative_leasing_concern-6
+Bill ko sa kuryente,Wala pa pong official receipt po yung bill ko sa kuryente.,billing_payment_concern,billing_payment_concern-tl-2-5
+Crack in wall,There is a big crack forming on our bedroom wall. Kailan po pwede maayos?,structural_damage,structural_damage-1
+Report,Room 305 here. the floor tiles near the door are cracked and lifting.,structural_damage,structural_damage-2
+Toilet,Hello! toilet is leaking. Please advise.,plumbing_water_emergency,plumbing_water_emergency-en-0-0
+Leaking pipe under sink,"Pa-report lang po, may tagas sa tubo sa ilalim ng lababo.",plumbing_water_emergency,plumbing_water_emergency-7
+Concern,The window latch was forced open since yesterday.,security_concern,security_concern-en-3-2
+The room next door,"Ma'am/Sir, our the room next door is very noisy at night. Sana maayos agad.",noise_roommate_concern,noise_roommate_concern-en-1-0
+Cannot upload receipt,Hindi ma-upload yung screenshot ng payment sa portal since yesterday.,account_access_issue,account_access_issue-6
+Compliment,"Very happy with the place, thank you for the quick repairs po.",suggestion_feedback,suggestion_feedback-10
+CCTV not working,Good evening po. the CCTV in the hallway seems to be off. Salamat!,security_concern,security_concern-5
+Floor drain,"Ma'am/Sir, floor drain has no water. Sana maayos agad.",plumbing_water_emergency,plumbing_water_emergency-en-5-2
+Issue,Room 3B here. our door lock was stolen.,security_concern,security_concern-en-0-5
+Door lock,"Ma'am/Sir, the door lock is not working. Sana maayos agad.",security_concern,security_concern-en-0-4
+Fall hazard on stairs,Hello! the stairs are slippery and there is no handrail on one side. Please advise.,safety_security,safety_security-0
+WiFi keeps disconnecting,"Pa-report lang po, the WiFi on the 2nd floor drops every few minutes.",facilities_amenities,facilities_amenities-0
+Curtain rod fell,Nahulog po yung kurtina at yung rod.,maintenance_repairs,maintenance_repairs-7
+Mga tao sa hallway,"Hello po, bukas ilaw buong gabi po yung mga tao sa hallway. Thank you.",noise_roommate_concern,noise_roommate_concern-tl-4-5
+Kusina,"Kusina, may singaw ng gas.",fire_safety_hazard,fire_safety_hazard-tl-0-4
+Switch ng ilaw,"Good morning, switch ng ilaw, sobrang init. Pakicheck po.",electrical_issue,electrical_issue-tl-2-4
+Locker cannot lock,"Ma'am/Sir, my locker lock is broken, I can't secure my things. Sana maayos agad.",security_concern,security_concern-7
+Roommate smells,"Hindi naliligo yung kasama ko sa kwarto, amoy na po since yesterday.",noise_roommate_concern,noise_roommate_concern-13
+Dark hallway,"Sobrang dilim sa hallway sa gabi, delikado maglakad po.",safety_security,safety_security-1
+Staircase,"Hi admin, the staircase is blocked by boxes.",safety_security,safety_security-en-1-2
+Washing machine,"Hi, just reporting that washing machine is very slow.",facilities_amenities,facilities_amenities-en-1-0
+Rejected payment,"Hello! bakit po na-reject yung payment ko, nagbayad naman po ako. Please advise.",billing_payment_concern,billing_payment_concern-3
+Payment not reflected,"Ma'am/Sir, I paid my rent through GCash yesterday but it still shows unpaid. Sana maayos agad.",billing_payment_concern,billing_payment_concern-0
+Guest policy,"Hi po, our guest policy needs to be renewed kanina pa.",administrative_leasing_concern,administrative_leasing_concern-en-5-0
+Smoke detector beeping,"The smoke detector keeps beeping, battery might be low.",fire_safety_hazard,fire_safety_hazard-2
+Candles left burning,My roommate leaves candles burning when we sleep. Kailan po pwede maayos?,fire_safety_hazard,fire_safety_hazard-7
+Rooftop,"Ma'am/Sir, yung rooftop namin delikado daanan. Sana maayos agad.",safety_security,safety_security-tl-4-5
+Help po,Good evening po. the app could use more tables. Salamat!,suggestion_feedback,suggestion_feedback-en-3-0
+Tubo sa ilalim ng lababo,Yung tubo sa ilalim ng lababo namin umaapaw. Kailan po pwede maayos?,plumbing_water_emergency,plumbing_water_emergency-tl-4-3
+Hagdan,"Hello! hagdan, walang railing. Please advise.",safety_security,safety_security-tl-1-4
+Exposed wires,There are exposed wires near the bathroom light po.,electrical_issue,electrical_issue-13
+Sahig sa common area,Sobrang dilim sa gabi po yung sahig sa common area po.,safety_security,safety_security-tl-3-0
+Washing machine,Good evening po. yung washing machine namin sobrang bagal. Salamat!,facilities_amenities,facilities_amenities-tl-1-0
+Report,"Admin, gusto ko po iusog po yung move-out date, pa-help naman po.",administrative_leasing_concern,administrative_leasing_concern-tl-3-3
+Main gate,Good evening po. yung main gate namin hindi gumagana. Salamat!,security_concern,security_concern-tl-1-4
+Overloaded outlet,"Hello po, sobrang daming nakasaksak sa isang outlet, baka magliyab. Thank you.",fire_safety_hazard,fire_safety_hazard-8
+The people in the hallway,Good evening po. our the people in the hallway keeps the lights on all night. Salamat!,noise_roommate_concern,noise_roommate_concern-en-4-5
+Lock ng pinto,"Hi po, lock ng pinto, sira at ayaw mag-lock kanina pa.",security_concern,security_concern-tl-0-0
+Outlet sa tabi ng kama,"Pa-report lang po, walang kuryente po yung outlet sa tabi ng kama.",electrical_issue,electrical_issue-tl-4-0
+Help po,"Hi, just reporting that the treadmill in the gym is broken.",facilities_amenities,facilities_amenities-8
+Payment not reflected,"Hi admin, I paid my rent through GCash yesterday but it still shows unpaid.",billing_payment_concern,billing_payment_concern-0
+Suspicious person outside,Hello! there is a suspicious man waiting outside the gate every night. Please advise.,security_concern,security_concern-13
+Help po,Room 101 here. tunog nang tunog po yung tangke ng LPG.,fire_safety_hazard,fire_safety_hazard-tl-4-2
+Partial payment,"Pwede po ba partial payment muna this month, short lang po since yesterday.",billing_payment_concern,billing_payment_concern-13
+Partial payment,"Hi, just reporting that pwede po ba partial payment muna this month, short lang po.",billing_payment_concern,billing_payment_concern-13
+Reset email,"Pa-report lang po, reset email is not working.",account_access_issue,account_access_issue-en-3-1
+Hagdan,"Hello po, hagdan, may basag na bubog. Thank you.",safety_security,safety_security-tl-1-3
+Late fee question,"Good morning, may late fee po ako kahit on time naman ako nagbayad. Pakicheck po.",billing_payment_concern,billing_payment_concern-4
+Singil sa tubig,"Hi admin, doble po ang singil po yung singil sa tubig.",billing_payment_concern,billing_payment_concern-tl-3-1
+My GCash payment,Room 204 here. my GCash payment was rejected.,billing_payment_concern,billing_payment_concern-en-1-3
+Broken glass in common area,Good evening po. there is broken glass on the floor of the lounge. Salamat!,safety_security,safety_security-9
+Floor is uneven,Room 201 here. lubog na po yung sahig malapit sa CR.,structural_damage,structural_damage-12
+Rooftop,Our rooftop has no railing since yesterday.,safety_security,safety_security-en-4-4
+Washing machine,Room 305 here. the washing machine is empty.,facilities_amenities,facilities_amenities-en-1-3
+Roommate brings visitors,Good evening po. my roommate keeps bringing friends late at night. Salamat!,noise_roommate_concern,noise_roommate_concern-4
+Issue,"Ma'am/Sir, may ipis at daga po sa kwarto, pa-spray po. Sana maayos agad.",maintenance_repairs,maintenance_repairs-13
+Logged out automatically,I keep getting logged out of the tenant portal.,account_access_issue,account_access_issue-10
+Roommate brings visitors,"Hi po, my roommate keeps bringing friends late at night kanina pa.",noise_roommate_concern,noise_roommate_concern-4
+Roommate uses my things,"Hi po, ginagamit ng roommate ko yung gamit ko nang walang paalam kanina pa.",noise_roommate_concern,noise_roommate_concern-2
+GCash reference number,"Hello po, na-upload ko na po yung screenshot pero hindi pa rin confirmed. Thank you.",billing_payment_concern,billing_payment_concern-11
+Copy of contract,Room 2A here. can I get a copy of my lease agreement.,administrative_leasing_concern,administrative_leasing_concern-4
+Tiles sa sahig,Good evening po. yung tiles sa sahig namin nagkakasira na. Salamat!,structural_damage,structural_damage-tl-2-4
+Feedback on cleaning,"Admin, the cleaning staff did a great job this week, pa-help naman po.",suggestion_feedback,suggestion_feedback-5
+WiFi,"Good morning, our WiFi is always full. Pakicheck po.",facilities_amenities,facilities_amenities-en-0-2
+Issue,Hello! the tenants upstairs brings visitors late at night. Please advise.,noise_roommate_concern,noise_roommate_concern-en-2-3
+Help po,"Access card ko, nanakaw since yesterday.",security_concern,security_concern-tl-5-5
+No water,Walang tubig sa CR since this morning since yesterday.,plumbing_water_emergency,plumbing_water_emergency-1
+Study area,"Ma'am/Sir, our study area is not working. Sana maayos agad.",facilities_amenities,facilities_amenities-en-5-1
+Slow internet,"Sobrang bagal ng internet, hindi maka-attend ng online class. Kailan po pwede maayos?",facilities_amenities,facilities_amenities-1
+Low water pressure,Mahina po ang tulo ng tubig sa shower tuwing umaga since yesterday.,plumbing_water_emergency,plumbing_water_emergency-4
+Locker ko,Good evening po. yung locker ko namin sira at ayaw mag-lock. Salamat!,security_concern,security_concern-tl-2-0
+Access card ko,"Ma'am/Sir, yung access card ko namin nabubuksan mula sa labas. Sana maayos agad.",security_concern,security_concern-tl-5-3
+Socket near my bed,The socket near my bed keeps tripping since yesterday.,electrical_issue,electrical_issue-en-4-3
+Hole in ceiling,"Ma'am/Sir, there is a hole in the ceiling board above my bed. Sana maayos agad.",structural_damage,structural_damage-9
+Party in other room,"Good morning, there is a party in room 305 and it's very noisy. Pakicheck po.",noise_roommate_concern,noise_roommate_concern-12
+Main gate,"Hello po, main gate, nanakaw. Thank you.",security_concern,security_concern-tl-1-5
+Light,Light keeps tripping. Kailan po pwede maayos?,electrical_issue,electrical_issue-en-1-3
+Light switch,Room 101 here. our light switch has no power.,electrical_issue,electrical_issue-en-2-0
+Wrong room on my account,"Hi, just reporting that ibang room po yung nakalagay sa profile ko.",account_access_issue,account_access_issue-8
+Kurtina,"Kurtina, kailangan ayusin since yesterday.",maintenance_repairs,maintenance_repairs-tl-5-2
+Bayad ko sa renta,"Good evening po. bayad ko sa renta, hindi pa po na-confirm. Salamat!",billing_payment_concern,billing_payment_concern-tl-0-0
+Snoring roommate,Hello! sobrang lakas humilik ng kasama ko sa kwarto. Please advise.,noise_roommate_concern,noise_roommate_concern-5
+Report,"Hello po, sana may mas malaking study table sa lobby. Thank you.",suggestion_feedback,suggestion_feedback-0
+Fire exit,"Ma'am/Sir, expired na po yung fire exit. Sana maayos agad.",fire_safety_hazard,fire_safety_hazard-tl-5-1
+Emergency exit,"Ma'am/Sir, emergency exit has broken glass on it. Sana maayos agad.",safety_security,safety_security-en-2-3
+Rooftop,Room 305 here. our rooftop is slippery and someone fell.,safety_security,safety_security-en-4-1
+Concern,"Hi, just reporting that sobrang lakas humilik ng kasama ko sa kwarto.",noise_roommate_concern,noise_roommate_concern-5
+Dangerous loose cabinet,"Admin, the wall cabinet in the kitchen might fall on someone, pa-help naman po.",safety_security,safety_security-13
+Leaking faucet,"Good morning, the faucet in the bathroom keeps dripping. Pakicheck po.",plumbing_water_emergency,plumbing_water_emergency-2
+Help po,"Hi po, hindi gumagana po yung access card ko kanina pa.",security_concern,security_concern-tl-5-4
+Barking dog next door,"Ma'am/Sir, may aso sa kabilang unit na tahol nang tahol. Sana maayos agad.",noise_roommate_concern,noise_roommate_concern-11
+Staircase,"Admin, the staircase has broken glass on it, pa-help naman po.",safety_security,safety_security-en-1-3
+Room assignment,"Hello po, mali ang pangalan ko po yung room assignment. Thank you.",administrative_leasing_concern,administrative_leasing_concern-tl-2-1
+Event idea,How about a movie night for tenants once a month.,suggestion_feedback,suggestion_feedback-7
+Lease,"Hi, just reporting that lease, gusto ko po iusog.",administrative_leasing_concern,administrative_leasing_concern-tl-1-3
+Garbage not collected,"Hello po, hindi pa nakukuha yung basura sa common area. Thank you.",facilities_amenities,facilities_amenities-11
+Hallway,Hallway is too dark at night. Kailan po pwede maayos?,safety_security,safety_security-en-0-0
+Forgot password,Nakalimutan ko po yung password ko sa app.,account_access_issue,account_access_issue-1
+Account ko,Laging may error po yung account ko since yesterday.,account_access_issue,account_access_issue-tl-0-2
+Hole in ceiling,"Good morning, there is a hole in the ceiling board above my bed. Pakicheck po.",structural_damage,structural_damage-9
+Improve the app,It would help if the app showed my due date on the home page. Kailan po pwede maayos?,suggestion_feedback,suggestion_feedback-8
+Unsafe walkway,"Admin, may nakaharang na gamit sa daanan papunta sa exit, pa-help naman po.",safety_security,safety_security-2
+Report,"Pa-report lang po, walang guard sa entrance kagabi mga 11 PM.",security_concern,security_concern-6
+Roof leak,The roof leaks into the hallway when it rains since yesterday.,structural_damage,structural_damage-4
+Circuit breaker,"Hi admin, our circuit breaker keeps flickering.",electrical_issue,electrical_issue-en-3-2
+The room next door,The room next door brings visitors late at night po.,noise_roommate_concern,noise_roommate_concern-en-1-3
+Outlet sa tabi ng kama,Laging nagti-trip po yung outlet sa tabi ng kama po.,electrical_issue,electrical_issue-tl-4-3
+Window frame,"Hi admin, window frame has termites.",structural_damage,structural_damage-en-5-5
+Request,The lights in our room keep flickering at night.,electrical_issue,electrical_issue-4
+Update emergency contact,"Hi po, papalitan ko po yung emergency contact ko kanina pa.",administrative_leasing_concern,administrative_leasing_concern-7
+Help po,Good evening po. the first aid kit on our floor is empty. Salamat!,safety_security,safety_security-3
+Main gate,"Main gate, may nagtangkang buksan po.",security_concern,security_concern-tl-1-2
+Ref sa kusina,"Hi admin, ref sa kusina, sobrang bagal.",facilities_amenities,facilities_amenities-tl-2-0
+Rooftop,"Hello po, rooftop would be nicer with plants. Thank you.",suggestion_feedback,suggestion_feedback-en-1-1
+Light bulb busted,"Pa-report lang po, pundido po yung ilaw sa kwarto namin.",electrical_issue,electrical_issue-2
+Window latch,Good evening po. our window latch was left open overnight. Salamat!,security_concern,security_concern-en-3-1
+Kabilang kwarto,"Kabilang kwarto, bukas ilaw buong gabi. Kailan po pwede maayos?",noise_roommate_concern,noise_roommate_concern-tl-1-5
+Party in other room,Hello! there is a party in room 305 and it's very noisy. Please advise.,noise_roommate_concern,noise_roommate_concern-12
+Bayad ko sa renta,"Hi, just reporting that wala pa pong official receipt po yung bayad ko sa renta.",billing_payment_concern,billing_payment_concern-tl-0-5
+Room assignment,Yung room assignment namin gusto ko po palitan. Kailan po pwede maayos?,administrative_leasing_concern,administrative_leasing_concern-tl-2-2
+Upuan,"Admin, yung upuan namin natanggal, pa-help naman po.",maintenance_repairs,maintenance_repairs-tl-4-4
+Flush not working,"Room 201 here. the toilet flush is broken, it does not refill.",plumbing_water_emergency,plumbing_water_emergency-6
+Change of bed,"Hi admin, pwede po ba lumipat sa lower bunk.",administrative_leasing_concern,administrative_leasing_concern-9
+Help po,"Admin, yung kabilang kwarto namin sobrang ingay sa gabi, pa-help naman po.",noise_roommate_concern,noise_roommate_concern-tl-1-0
+Main gate left open,The main gate was left open all night po.,security_concern,security_concern-2
+Flames from stove,"Good morning, nagkaapoy po yung kalan sa common kitchen. Pakicheck po.",fire_safety_hazard,fire_safety_hazard-13
+Blocked emergency exit,"Good morning, the emergency exit door is blocked by boxes. Pakicheck po.",safety_security,safety_security-7
+Kusina,Yung kusina namin sana may dagdag na mesa.,suggestion_feedback,suggestion_feedback-tl-4-0
+Room transfer request,"Hi po, can I transfer to a room with fewer bedspacers kanina pa.",administrative_leasing_concern,administrative_leasing_concern-2
+Kontrata,Yung kontrata namin may tanong po ako tungkol.,administrative_leasing_concern,administrative_leasing_concern-tl-0-5
+Termites in wall,May anay po sa dingding at sa pintuan po.,structural_damage,structural_damage-13
+Common area floor,The common area floor has no railing. Kailan po pwede maayos?,safety_security,safety_security-en-3-4
+My water bill,"Hello po, my water bill is not showing as paid. Thank you.",billing_payment_concern,billing_payment_concern-en-3-0
+Harassment outside building,May nambabastos sa labas ng boarding house tuwing gabi. Kailan po pwede maayos?,safety_security,safety_security-8
+Copy of contract,Hello! can I get a copy of my lease agreement. Please advise.,administrative_leasing_concern,administrative_leasing_concern-4
+Tubo sa ilalim ng lababo,"Tubo sa ilalim ng lababo, barado po.",plumbing_water_emergency,plumbing_water_emergency-tl-4-1
+Request,"Hello po, ibang room po yung nakalagay sa profile ko. Thank you.",account_access_issue,account_access_issue-8
+Walkway outside,"Hello po, the walkway outside has broken glass on it. Thank you.",safety_security,safety_security-en-5-3
+Brownout in our floor,"Good evening po. brownout po sa buong second floor, yung ibang floor meron. Salamat!",electrical_issue,electrical_issue-11
+Wrong amount on bill,Room 101 here. the amount on my bill is higher than what we agreed on.,billing_payment_concern,billing_payment_concern-2
+Deposit ko,"Hello! deposit ko, na-reject po. Please advise.",billing_payment_concern,billing_payment_concern-tl-4-3
+Roommate uses my things,Ginagamit ng roommate ko yung gamit ko nang walang paalam since yesterday.,noise_roommate_concern,noise_roommate_concern-2
+GCash payment ko,Yung GCash payment ko namin doble po ang singil.,billing_payment_concern,billing_payment_concern-tl-1-1
+Clogged sink,"Admin, the kitchen sink is clogged and water won't drain, pa-help naman po.",plumbing_water_emergency,plumbing_water_emergency-5
+Refund of deposit,"Ma'am/Sir, kailan po marerefund yung security deposit ko. Sana maayos agad.",billing_payment_concern,billing_payment_concern-10
+Washing machine,Hello! the washing machine is not working. Please advise.,facilities_amenities,facilities_amenities-en-1-1
+Wrong name on contract,"Hi, just reporting that mali po yung spelling ng pangalan ko sa kontrata.",administrative_leasing_concern,administrative_leasing_concern-3
+Password ko,Yung password ko namin ayaw gumana po.,account_access_issue,account_access_issue-tl-1-1
+Sparking outlet,Good evening po. the outlet sparked when I plugged in my charger. Salamat!,electrical_issue,electrical_issue-1
+Wrong name on contract,Good evening po. mali po yung spelling ng pangalan ko sa kontrata. Salamat!,administrative_leasing_concern,administrative_leasing_concern-3
+Electric fan broken,"Ma'am/Sir, the electric fan in our room stopped working. Sana maayos agad.",maintenance_repairs,maintenance_repairs-4
+Request,Good evening po. the cleaning staff did a great job this week. Salamat!,suggestion_feedback,suggestion_feedback-5
+Kama,Maingay na po yung kama.,maintenance_repairs,maintenance_repairs-tl-2-3
+My roommate,My roommate brings visitors late at night. Kailan po pwede maayos?,noise_roommate_concern,noise_roommate_concern-en-0-3
+Missing belongings,"Hi po, my laptop went missing from my locker kanina pa.",security_concern,security_concern-4
+TV sa lounge,Yung TV sa lounge namin laging puno since yesterday.,facilities_amenities,facilities_amenities-tl-4-2
+Gas leak smell,"Amoy gas po sa kusina, baka may leak.",fire_safety_hazard,fire_safety_hazard-5
+Broken glass in common area,"Good morning, there is broken glass on the floor of the lounge. Pakicheck po.",safety_security,safety_security-9
+Kitchen ref is full,"Room 102 here. puno na po yung ref sa common kitchen, pakilinis.",facilities_amenities,facilities_amenities-3
+Bill ko sa kuryente,"Hi admin, mali po ang halaga po yung bill ko sa kuryente.",billing_payment_concern,billing_payment_concern-tl-2-2
+Hallway,Hallway has broken glass on it po.,safety_security,safety_security-en-0-3
+The group in the lounge,Our the group in the lounge shouts during quiet hours po.,noise_roommate_concern,noise_roommate_concern-en-5-4
+Issue,My roommate plays loud music while I'm studying po.,noise_roommate_concern,noise_roommate_concern-1
+Moving out notice,"Hi, just reporting that magbibigay na po ako ng notice, aalis na po ako next month.",administrative_leasing_concern,administrative_leasing_concern-1
+Bubong,"Bubong, tumutulo tuwing umuulan since yesterday.",structural_damage,structural_damage-tl-3-1
+Fire extinguisher expired,"Hi admin, the fire extinguisher on our floor is already expired.",fire_safety_hazard,fire_safety_hazard-1
+My electricity bill,My electricity bill is not showing as paid since yesterday.,billing_payment_concern,billing_payment_concern-en-2-0
+Noisy neighbors,May maingay po sa kabilang room past midnight.,noise_roommate_concern,noise_roommate_concern-0
+Concern,Room 201 here. maingay na po yung aircon.,maintenance_repairs,maintenance_repairs-tl-0-3
+Help po,My roommate takes loud phone calls at 2 AM since yesterday.,noise_roommate_concern,noise_roommate_concern-7
+Study area,"Hello po, study area is always full. Thank you.",facilities_amenities,facilities_amenities-en-5-2
+Bathroom flooding,The bathroom floor is flooding from the toilet po.,plumbing_water_emergency,plumbing_water_emergency-11
+Dangerous loose cabinet,Good evening po. the wall cabinet in the kitchen might fall on someone. Salamat!,safety_security,safety_security-13
+Room assignment,"Pa-report lang po, gusto ko po iusog po yung room assignment.",administrative_leasing_concern,administrative_leasing_concern-tl-2-3
+Lost key,"Nawala ko po yung susi ng kwarto, pa-duplicate po since yesterday.",security_concern,security_concern-1
+Concern,Room 2A here. the move-out date needs to be moved earlier.,administrative_leasing_concern,administrative_leasing_concern-en-3-3
+Roof,The roof is leaking when it rains.,structural_damage,structural_damage-en-3-1
+Saksakan,Hello! nag-spark po po yung saksakan. Please advise.,electrical_issue,electrical_issue-tl-0-1
+Roommate not cleaning,"Admin, hindi naglilinis yung roommate ko, ang kalat ng room, pa-help naman po.",noise_roommate_concern,noise_roommate_concern-6
+My electricity bill,"Hi, just reporting that my electricity bill has an extra penalty.",billing_payment_concern,billing_payment_concern-en-2-4
+WiFi keeps disconnecting,The WiFi on the 2nd floor drops every few minutes. Kailan po pwede maayos?,facilities_amenities,facilities_amenities-0
+Flickering lights,Good evening po. the lights in our room keep flickering at night. Salamat!,electrical_issue,electrical_issue-4
+Cracked window glass,The window glass in our room is cracked. Kailan po pwede maayos?,structural_damage,structural_damage-11
+Door hinge squeaky,"Hi, just reporting that maingay at maluwag yung bisagra ng pinto.",maintenance_repairs,maintenance_repairs-3
+Deposit ko,Good evening po. yung deposit ko namin doble po ang singil. Salamat!,billing_payment_concern,billing_payment_concern-tl-4-1
+Study chair,Our study chair needs to be replaced po.,maintenance_repairs,maintenance_repairs-en-4-5
+Drawer stuck,My drawer is stuck and won't open. Kailan po pwede maayos?,maintenance_repairs,maintenance_repairs-8
+Toilet,"Admin, the toilet has very low pressure, pa-help naman po.",plumbing_water_emergency,plumbing_water_emergency-en-0-4
+Roommate not cleaning,"Pa-report lang po, hindi naglilinis yung roommate ko, ang kalat ng room.",noise_roommate_concern,noise_roommate_concern-6
+Aircon remote missing,"Hello! sira yung remote ng aircon, hindi ma-adjust. Please advise.",maintenance_repairs,maintenance_repairs-12
+Injury in common area,"Hi admin, nadulas po ako sa hagdan, kailangan po ng anti-slip.",safety_security,safety_security-12
+Move-out date,"Hello po, the move-out date has my name misspelled. Thank you.",administrative_leasing_concern,administrative_leasing_concern-en-3-1
+Flush not working,"Good evening po. the toilet flush is broken, it does not refill. Salamat!",plumbing_water_emergency,plumbing_water_emergency-6
+Verification code,"Hi, just reporting that verification code, na-lock po.",account_access_issue,account_access_issue-tl-4-0
+Help po,Our study area would be nicer with plants po.,suggestion_feedback,suggestion_feedback-en-0-1
+Leaking faucet,The faucet in the bathroom keeps dripping since yesterday.,plumbing_water_emergency,plumbing_water_emergency-2
+Switch not working,"Admin, the light switch in the hallway does nothing, pa-help naman po.",electrical_issue,electrical_issue-8
+Mga tao sa hallway,Hello! malakas magpatugtog po yung mga tao sa hallway. Please advise.,noise_roommate_concern,noise_roommate_concern-tl-4-1
+Smoke detector beeping,"Pa-report lang po, the smoke detector keeps beeping, battery might be low.",fire_safety_hazard,fire_safety_hazard-2
+Extension cord melted,Natunaw po yung extension cord na binigay sa room.,electrical_issue,electrical_issue-9
+Bike parking,Room 204 here. can we have a bike rack near the gate.,suggestion_feedback,suggestion_feedback-4
+Clogged sink,"Hi admin, the kitchen sink is clogged and water won't drain.",plumbing_water_emergency,plumbing_water_emergency-5
+Help po,Main gate is not working po.,security_concern,security_concern-en-1-4
+Roommate smells,"Pa-report lang po, hindi naliligo yung kasama ko sa kwarto, amoy na po.",noise_roommate_concern,noise_roommate_concern-13
+Sink,The sink is clogged po.,plumbing_water_emergency,plumbing_water_emergency-en-2-1
+TV sa lounge,"Pa-report lang po, TV sa lounge, hindi gumagana.",facilities_amenities,facilities_amenities-tl-4-1
+Request,The sink has no water.,plumbing_water_emergency,plumbing_water_emergency-en-2-2
+Help po,"Hello po, the WiFi on the 2nd floor drops every few minutes. Thank you.",facilities_amenities,facilities_amenities-0
+Help po,"Hello po, the dashboard page keeps loading and never opens. Thank you.",account_access_issue,account_access_issue-7
+Stolen package,"Hi admin, nawala po yung parcel ko sa front desk.",security_concern,security_concern-10
+WiFi,Good evening po. WiFi closes too early. Salamat!,facilities_amenities,facilities_amenities-en-0-5
+Door lock,Door lock can be opened from outside.,security_concern,security_concern-en-0-3
+Flickering lights,"Ma'am/Sir, the lights in our room keep flickering at night. Sana maayos agad.",electrical_issue,electrical_issue-4
+Ceiling,Room 102 here. our ceiling has termites.,structural_damage,structural_damage-en-0-5
+Account locked,Room 3B here. na-lock po yung account ko after ilang tries.,account_access_issue,account_access_issue-3
+Help po,There is a penalty charge on my account that I don't understand po.,billing_payment_concern,billing_payment_concern-12
+Advance payment,"Good morning, I want to pay two months in advance, how do I do that. Pakicheck po.",billing_payment_concern,billing_payment_concern-8
+Fire extinguisher,Room 3B here. fire extinguisher is leaking gas.,fire_safety_hazard,fire_safety_hazard-en-1-4
+Fire alarm,"Hi, just reporting that may amoy sunog at usok po yung fire alarm.",fire_safety_hazard,fire_safety_hazard-tl-3-0
+Ceiling fan wiring,"Ma'am/Sir, the ceiling fan stopped and the switch makes a buzzing sound. Sana maayos agad.",electrical_issue,electrical_issue-10
+Dark hallway,"Ma'am/Sir, sobrang dilim sa hallway sa gabi, delikado maglakad. Sana maayos agad.",safety_security,safety_security-1
+Reset email,"Admin, lagi akong nalo-logout po yung reset email, pa-help naman po.",account_access_issue,account_access_issue-tl-3-5
+Stairs,Stairs is leaking when it rains since yesterday.,structural_damage,structural_damage-en-4-1
+More outlets in study area,Suggestion: add more outlets in the study area for laptops.,suggestion_feedback,suggestion_feedback-12
+Mga tao sa hallway,Room 201 here. sobrang ingay sa gabi po yung mga tao sa hallway.,noise_roommate_concern,noise_roommate_concern-tl-4-0
+Need official receipt,Can I get an official receipt for my deposit payment since yesterday.,billing_payment_concern,billing_payment_concern-5
+Emergency exit,"Hi admin, our emergency exit is too dark at night.",safety_security,safety_security-en-2-0
+Slow internet,"Ma'am/Sir, sobrang bagal ng internet, hindi maka-attend ng online class. Sana maayos agad.",facilities_amenities,facilities_amenities-1
+My GCash payment,"Hi admin, my GCash payment was charged twice.",billing_payment_concern,billing_payment_concern-en-1-1
+Outlet sa tabi ng kama,"Admin, sobrang init po yung outlet sa tabi ng kama, pa-help naman po.",electrical_issue,electrical_issue-tl-4-4
+Overnight guest permission,Pwede po bang mag-overnight yung kapatid ko this weekend po.,administrative_leasing_concern,administrative_leasing_concern-5
+Issue,Our guest policy needs clarification.,administrative_leasing_concern,administrative_leasing_concern-en-5-4
+Water refilling station,Sana may water refilling station sa bawat floor. Kailan po pwede maayos?,suggestion_feedback,suggestion_feedback-6
+Patakaran sa bisita,"Hi, just reporting that patakaran sa bisita, mali ang pangalan ko.",administrative_leasing_concern,administrative_leasing_concern-tl-5-1
+Nasa taas na kwarto,"Admin, nasa taas na kwarto, malakas magpatugtog, pa-help naman po.",noise_roommate_concern,noise_roommate_concern-tl-2-1
+Staircase,The staircase has no railing.,safety_security,safety_security-en-1-4
+Gate access card,Room 3B here. my access card for the gate stopped working.,security_concern,security_concern-12
+Smoke detector,Yung smoke detector namin expired na. Kailan po pwede maayos?,fire_safety_hazard,fire_safety_hazard-tl-2-1
+Issue,"Hello po, the gate access card is broken and won't lock. Thank you.",security_concern,security_concern-en-5-0
+Floor is uneven,Lubog na po yung sahig malapit sa CR.,structural_damage,structural_damage-12
+Report,"Admin, study area, hindi gumagana, pa-help naman po.",facilities_amenities,facilities_amenities-tl-5-1
+Suggestion for gym,It would be nice to have a small gym area. Kailan po pwede maayos?,suggestion_feedback,suggestion_feedback-1
+Reset email,Our reset email keeps showing an error. Kailan po pwede maayos?,account_access_issue,account_access_issue-en-3-2
+Recycling bins,"Hi po, suggest ko po maglagay ng recycling bins kanina pa.",suggestion_feedback,suggestion_feedback-9
+My invoice,"Ma'am/Sir, my invoice is not showing as paid. Sana maayos agad.",billing_payment_concern,billing_payment_concern-en-5-0
+Extension cord melted,Natunaw po yung extension cord na binigay sa room. Kailan po pwede maayos?,electrical_issue,electrical_issue-9
+Lounge TV,"Good morning, our lounge TV has no signal. Pakicheck po.",facilities_amenities,facilities_amenities-en-4-4
+Circuit breaker,Circuit breaker is overheating po.,electrical_issue,electrical_issue-en-3-4
+Concern,Room 102 here. maluwag na po yung railing sa balcony.,structural_damage,structural_damage-10
+Broken door lock,Hindi po nagla-lock nang maayos ang pinto ng room.,security_concern,security_concern-0
+Report,What time is the curfew on weekends since yesterday.,administrative_leasing_concern,administrative_leasing_concern-8
+Room transfer request,Can I transfer to a room with fewer bedspacers since yesterday.,administrative_leasing_concern,administrative_leasing_concern-2
+Roommate lights on,"Hi, just reporting that my roommate keeps the lights on all night.",noise_roommate_concern,noise_roommate_concern-10
+Main gate left open,The main gate was left open all night since yesterday.,security_concern,security_concern-2
+Inidoro,"Hi, just reporting that mabaho po yung inidoro.",plumbing_water_emergency,plumbing_water_emergency-tl-0-5
+Report,Good evening po. the toilet is clogged. Salamat!,plumbing_water_emergency,plumbing_water_emergency-en-0-1
+Longer kitchen hours,"Hi admin, sana po open ang kitchen hanggang 11 PM.",suggestion_feedback,suggestion_feedback-11
+Smoke in hallway,"May usok sa hallway, parang may nasusunog since yesterday.",fire_safety_hazard,fire_safety_hazard-0
+Water is dirty,Brown po yung lumalabas na tubig sa gripo. Kailan po pwede maayos?,plumbing_water_emergency,plumbing_water_emergency-10
+Burst pipe,"Ma'am/Sir, pumutok yung tubo sa tabi ng CR, bumabaha na. Sana maayos agad.",plumbing_water_emergency,plumbing_water_emergency-3
+Bike parking,Hello! can we have a bike rack near the gate. Please advise.,suggestion_feedback,suggestion_feedback-4
+Gripo,"Pa-report lang po, barado po yung gripo.",plumbing_water_emergency,plumbing_water_emergency-tl-1-1
+Help po,"Hi, just reporting that bulok na yung kahoy ng frame ng bintana.",structural_damage,structural_damage-8
+Window latch,"Hello po, window latch is broken and won't lock. Thank you.",security_concern,security_concern-en-3-0
+Pet policy,Pwede po ba mag-alaga ng pusa sa room po.,administrative_leasing_concern,administrative_leasing_concern-13
+Water heater not working,"Admin, walang mainit na tubig sa shower, yung heater ayaw gumana, pa-help naman po.",plumbing_water_emergency,plumbing_water_emergency-12
+Smoke detector,Hello! yung smoke detector namin may singaw ng gas. Please advise.,fire_safety_hazard,fire_safety_hazard-tl-2-4
+Request,It would be nice to have a small gym area since yesterday.,suggestion_feedback,suggestion_feedback-1
+Move-out date,Hello! our move-out date needs clarification. Please advise.,administrative_leasing_concern,administrative_leasing_concern-en-3-4
+Stairs,"Admin, our stairs has termites, pa-help naman po.",structural_damage,structural_damage-en-4-5
+Overnight guest permission,"Hi admin, pwede po bang mag-overnight yung kapatid ko this weekend.",administrative_leasing_concern,administrative_leasing_concern-5
+Visitors without logbook,Hello! may mga bisita na hindi nag-log in sa guard. Please advise.,security_concern,security_concern-11
+Drain sa banyo,"Ma'am/Sir, drain sa banyo, walang tubig. Sana maayos agad.",plumbing_water_emergency,plumbing_water_emergency-tl-5-2
+Cannot log in,"Hello po, I can't log in to my NEST account, it says wrong password. Thank you.",account_access_issue,account_access_issue-0
+Longer kitchen hours,Sana po open ang kitchen hanggang 11 PM.,suggestion_feedback,suggestion_feedback-11
+Report,"Hi, just reporting that the washing machine in the laundry area won't spin.",facilities_amenities,facilities_amenities-2
+Study area lights,"Hi po, can the study area stay open until midnight kanina pa.",facilities_amenities,facilities_amenities-5
+Bed frame broken,The bed frame is broken and the mattress is sagging.,maintenance_repairs,maintenance_repairs-2
+Issue,Good evening po. the wall is breaking apart. Salamat!,structural_damage,structural_damage-en-1-4
+Account locked,"Hi admin, na-lock po yung account ko after ilang tries.",account_access_issue,account_access_issue-3
+Report,Good evening po. walang laman yung water dispenser sa lobby. Salamat!,facilities_amenities,facilities_amenities-4
+Sink,"Hi, just reporting that the sink is leaking.",plumbing_water_emergency,plumbing_water_emergency-en-2-0
+Ceiling,"Pa-report lang po, our ceiling is leaking when it rains.",structural_damage,structural_damage-en-0-1
+My deposit,"Admin, my deposit was charged twice, pa-help naman po.",billing_payment_concern,billing_payment_concern-en-4-1
+Room assignment,The room assignment needs to be changed since yesterday.,administrative_leasing_concern,administrative_leasing_concern-en-2-2
+Report,Hindi ma-upload yung screenshot ng payment sa portal since yesterday.,account_access_issue,account_access_issue-6
+Moving out notice,"Hi po, magbibigay na po ako ng notice, aalis na po ako next month kanina pa.",administrative_leasing_concern,administrative_leasing_concern-1
+Payment not reflected,"Hi po, I paid my rent through GCash yesterday but it still shows unpaid kanina pa.",billing_payment_concern,billing_payment_concern-0
+Emergency exit,Hello! our emergency exit is unsafe to walk on. Please advise.,safety_security,safety_security-en-2-5
+Unsafe walkway,"Good morning, may nakaharang na gamit sa daanan papunta sa exit. Pakicheck po.",safety_security,safety_security-2
+Help po,"Hello po, the wall is wet and the paint is bubbling and peeling. Thank you.",structural_damage,structural_damage-7
+Issue,Good evening po. I keep getting logged out of the tenant portal. Salamat!,account_access_issue,account_access_issue-10
+Issue,"Hi, just reporting that marumi po yung common CR, pa-schedule po ng cleaning.",facilities_amenities,facilities_amenities-13
+Fire alarm,The fire alarm has a burning smell and smoke po.,fire_safety_hazard,fire_safety_hazard-en-3-0
+Ceiling,The ceiling has a big crack. Kailan po pwede maayos?,structural_damage,structural_damage-en-0-0
+Improve the app,It would help if the app showed my due date on the home page.,suggestion_feedback,suggestion_feedback-8
+Lost key,"Good morning, nawala ko po yung susi ng kwarto, pa-duplicate po. Pakicheck po.",security_concern,security_concern-1
+Password,Password keeps logging me out.,account_access_issue,account_access_issue-en-1-5
+Fire exit locked,Hello! naka-padlock po yung fire exit sa likod. Please advise.,fire_safety_hazard,fire_safety_hazard-12
+Concern,"Hi, just reporting that lounge TV closes too early.",facilities_amenities,facilities_amenities-en-4-5
+Fire extinguisher expired,"Hello po, the fire extinguisher on our floor is already expired. Thank you.",fire_safety_hazard,fire_safety_hazard-1
+Hot outlet,Mainit po yung saksakan kahit walang nakasaksak po.,electrical_issue,electrical_issue-6
+Report,"Good morning, bulok na yung kahoy ng frame ng bintana. Pakicheck po.",structural_damage,structural_damage-8
+CCTV,"CCTV, naiwang bukas buong gabi since yesterday.",security_concern,security_concern-tl-4-1
+Grupo sa lounge,"Admin, yung grupo sa lounge namin malakas magpatugtog, pa-help naman po.",noise_roommate_concern,noise_roommate_concern-tl-5-1
+My invoice,Good evening po. my invoice was rejected. Salamat!,billing_payment_concern,billing_payment_concern-en-5-3
+Bed frame,Good evening po. our bed frame is not working. Salamat!,maintenance_repairs,maintenance_repairs-en-2-0
+Bigger study table,"Hi, just reporting that sana may mas malaking study table sa lobby.",suggestion_feedback,suggestion_feedback-0
+Overloaded outlet,"Sobrang daming nakasaksak sa isang outlet, baka magliyab. Kailan po pwede maayos?",fire_safety_hazard,fire_safety_hazard-8
+Report,Our roof has termites. Kailan po pwede maayos?,structural_damage,structural_damage-en-3-5
+Aircon,"Good evening po. aircon, sira na. Salamat!",maintenance_repairs,maintenance_repairs-tl-0-1
+Study area,"Ma'am/Sir, study area, laging puno. Sana maayos agad.",facilities_amenities,facilities_amenities-tl-5-2
+Late fee question,May late fee po ako kahit on time naman ako nagbayad.,billing_payment_concern,billing_payment_concern-4
+Fire exit,"Pa-report lang po, fire exit keeps beeping.",fire_safety_hazard,fire_safety_hazard-en-5-2
+Wall,"Hi po, our wall is leaking when it rains kanina pa.",structural_damage,structural_damage-en-1-1
+Loud videoke,Hello! may nagvivideoke sa baba hanggang 1 AM. Please advise.,noise_roommate_concern,noise_roommate_concern-3
+Cannot log in,"Hi po, I can't log in to my NEST account, it says wrong password kanina pa.",account_access_issue,account_access_issue-0
+Room transfer request,Hello! can I transfer to a room with fewer bedspacers. Please advise.,administrative_leasing_concern,administrative_leasing_concern-2
+Faucet,Room 305 here. the faucet has no water.,plumbing_water_emergency,plumbing_water_emergency-en-1-2
+Broken door lock,"Good morning, hindi po nagla-lock nang maayos ang pinto ng room. Pakicheck po.",security_concern,security_concern-0
+Crack in wall,"Hi, just reporting that there is a big crack forming on our bedroom wall.",structural_damage,structural_damage-1
+Damaged floor tiles,"Hi po, the floor tiles near the door are cracked and lifting kanina pa.",structural_damage,structural_damage-2
+Curfew rule,Hello! our curfew rule needs to be changed. Please advise.,administrative_leasing_concern,administrative_leasing_concern-en-4-2
+Request,"Hi, just reporting that sobrang bagal ng internet, hindi maka-attend ng online class.",facilities_amenities,facilities_amenities-1
+Kusina,Hello! yung kusina namin sana may lagayan ng bike. Please advise.,suggestion_feedback,suggestion_feedback-tl-4-2
+Fire extinguisher,"Pa-report lang po, fire extinguisher is locked with a padlock.",fire_safety_hazard,fire_safety_hazard-en-1-5
+Grupo sa lounge,"Pa-report lang po, grupo sa lounge, nagdadala ng bisita sa gabi.",noise_roommate_concern,noise_roommate_concern-tl-5-3
+Moving out notice,"Hi, just reporting that magbibigay na po ako ng notice, aalis na po ako next month.",administrative_leasing_concern,administrative_leasing_concern-1
+Help po,"Pa-report lang po, I was charged twice for this month's electricity bill.",billing_payment_concern,billing_payment_concern-1
+Cabinet door,"Hi, just reporting that our cabinet door needs to be replaced.",maintenance_repairs,maintenance_repairs-en-3-5
+Leaking pipe under sink,"Admin, may tagas sa tubo sa ilalim ng lababo, pa-help naman po.",plumbing_water_emergency,plumbing_water_emergency-7
+Report,Good evening po. tumutulo po yung tubig sa aircon. Salamat!,maintenance_repairs,maintenance_repairs-5
+Request,"Hello po, lease, pakilinaw po. Thank you.",administrative_leasing_concern,administrative_leasing_concern-tl-1-4
+App,Yung app namin sana may dagdag na mesa. Kailan po pwede maayos?,suggestion_feedback,suggestion_feedback-tl-3-0
+Account,"Good morning, the account is locked. Pakicheck po.",account_access_issue,account_access_issue-en-0-0
+Dingding,"Hi po, dingding, lumulubog na kanina pa.",structural_damage,structural_damage-tl-1-2
+Garbage not collected,Hello! hindi pa nakukuha yung basura sa common area. Please advise.,facilities_amenities,facilities_amenities-11
+Breaker keeps tripping,The circuit breaker trips every time we use the rice cooker. Kailan po pwede maayos?,electrical_issue,electrical_issue-3
+Cannot upload receipt,"Admin, hindi ma-upload yung screenshot ng payment sa portal, pa-help naman po.",account_access_issue,account_access_issue-6
+Help po,"Hi po, I paid my rent through GCash yesterday but it still shows unpaid kanina pa.",billing_payment_concern,billing_payment_concern-0
+Noisy neighbors,May maingay po sa kabilang room past midnight since yesterday.,noise_roommate_concern,noise_roommate_concern-0
+Request,"Hello po, may tumutulo po sa kisame tuwing malakas ang ulan. Thank you.",structural_damage,structural_damage-0
+Advance payment,"Good morning, I want to pay two months in advance, how do I do that. Pakicheck po.",billing_payment_concern,billing_payment_concern-8
+Burst pipe,"Admin, pumutok yung tubo sa tabi ng CR, bumabaha na, pa-help naman po.",plumbing_water_emergency,plumbing_water_emergency-3
+Rent increase notice,"Ma'am/Sir, is the rent increasing next year. Sana maayos agad.",administrative_leasing_concern,administrative_leasing_concern-12
+Concern,"Good morning, may nagvivideoke sa baba hanggang 1 AM. Pakicheck po.",noise_roommate_concern,noise_roommate_concern-3
+Reset email,"Hi admin, laging may error po yung reset email.",account_access_issue,account_access_issue-tl-3-2
+Grupo sa lounge,"Admin, yung grupo sa lounge namin sumisigaw kahit quiet hours, pa-help naman po.",noise_roommate_concern,noise_roommate_concern-tl-5-4
+Curfew,"Curfew, gusto ko po iusog. Kailan po pwede maayos?",administrative_leasing_concern,administrative_leasing_concern-tl-4-3
+Electric bill too high,"Hi po, ang laki po ng singil sa kuryente ngayong buwan, pa-explain po kanina pa.",billing_payment_concern,billing_payment_concern-6
+No water,Walang tubig sa CR since this morning. Kailan po pwede maayos?,plumbing_water_emergency,plumbing_water_emergency-1
+Concern,"Good evening po. the window latch is broken, anyone can open it from outside. Salamat!",security_concern,security_concern-9
+Kusina,"Room 305 here. kusina, sana makita ang due date.",suggestion_feedback,suggestion_feedback-tl-4-3
+Concern,"Hi, just reporting that the shower head is broken and sprays everywhere.",plumbing_water_emergency,plumbing_water_emergency-8
+Request,Ginagamit ng roommate ko yung gamit ko nang walang paalam since yesterday.,noise_roommate_concern,noise_roommate_concern-2
+No evacuation map,"Hi po, walang evacuation plan na nakapaskil sa floor namin kanina pa.",safety_security,safety_security-10
+Hagdan,"Good morning, hagdan, may nakaharang. Pakicheck po.",safety_security,safety_security-tl-1-2
+Kama,"Kama, sira na since yesterday.",maintenance_repairs,maintenance_repairs-tl-2-1
+Floor drain backing up,Umaapaw po yung floor drain sa banyo po.,plumbing_water_emergency,plumbing_water_emergency-9
+My water bill,My water bill needs an official receipt.,billing_payment_concern,billing_payment_concern-en-3-5
+Bed frame broken,"Ma'am/Sir, the bed frame is broken and the mattress is sagging. Sana maayos agad.",maintenance_repairs,maintenance_repairs-2
+Stolen package,"Hi admin, nawala po yung parcel ko sa front desk.",security_concern,security_concern-10
+Help po,App login is locked po.,account_access_issue,account_access_issue-en-5-0
+Need more drying racks,"Hello po, kulang po yung sampayan sa rooftop. Thank you.",facilities_amenities,facilities_amenities-9
+Lobby TV not working,"Admin, the TV in the lounge has no signal, pa-help naman po.",facilities_amenities,facilities_amenities-12
+Kisame,Good evening po. yung kisame namin may anay. Salamat!,structural_damage,structural_damage-tl-0-5
+Refund of deposit,Kailan po marerefund yung security deposit ko since yesterday.,billing_payment_concern,billing_payment_concern-10
+Aircon not cooling,Good evening po. the aircon blows air but it is not cold anymore. Salamat!,maintenance_repairs,maintenance_repairs-0
+Resibo ko,"Good morning, resibo ko, doble po ang singil. Pakicheck po.",billing_payment_concern,billing_payment_concern-tl-5-1
+Washing machine broken,"Hello po, the washing machine in the laundry area won't spin. Thank you.",facilities_amenities,facilities_amenities-2
+Floor drain,"Good morning, floor drain is overflowing. Pakicheck po.",plumbing_water_emergency,plumbing_water_emergency-en-5-3
+Request,Yung verification code namin ayaw gumana. Kailan po pwede maayos?,account_access_issue,account_access_issue-tl-4-1
+My water bill,My water bill has the wrong amount since yesterday.,billing_payment_concern,billing_payment_concern-en-3-2
+No power in room,Walang kuryente sa room namin pero may kuryente sa iba. Kailan po pwede maayos?,electrical_issue,electrical_issue-5
+Help po,Good evening po. there are aggressive stray dogs near the gate at night. Salamat!,safety_security,safety_security-6
+The room next door,Hello! our the room next door keeps the lights on all night. Please advise.,noise_roommate_concern,noise_roommate_concern-en-1-5
+Two accounts,"Hi, just reporting that may dalawa po akong account, pa-merge po.",account_access_issue,account_access_issue-11
+Outlet,"Hello po, our outlet is sparking. Thank you.",electrical_issue,electrical_issue-en-0-1
+Switch not working,"Pa-report lang po, the light switch in the hallway does nothing.",electrical_issue,electrical_issue-8
+The kitchen,Room 305 here. the kitchen should have a schedule board.,suggestion_feedback,suggestion_feedback-en-4-5
+Report,"Admin, upuan, kailangan ayusin, pa-help naman po.",maintenance_repairs,maintenance_repairs-tl-4-2
+Tiles sa sahig,Hello! may amag at basa po yung tiles sa sahig. Please advise.,structural_damage,structural_damage-tl-2-3
+Bigger study table,Hello! sana may mas malaking study table sa lobby. Please advise.,suggestion_feedback,suggestion_feedback-0
+My GCash payment,"Ma'am/Sir, my GCash payment is not showing as paid. Sana maayos agad.",billing_payment_concern,billing_payment_concern-en-1-0
+Barking dog next door,"Hello po, may aso sa kabilang unit na tahol nang tahol. Thank you.",noise_roommate_concern,noise_roommate_concern-11
+Fire extinguisher,"Hi po, may singaw ng gas po yung fire extinguisher kanina pa.",fire_safety_hazard,fire_safety_hazard-tl-1-4
+Help po,Sira na po yung isang baitang ng hagdan sa 2nd floor since yesterday.,structural_damage,structural_damage-6
+Kisame,"Ma'am/Sir, nagkakasira na po yung kisame. Sana maayos agad.",structural_damage,structural_damage-tl-0-4
+Smoking inside room,"Good evening po. someone is smoking inside the room, cigarette butts everywhere. Salamat!",fire_safety_hazard,fire_safety_hazard-10
+Inidoro,"Ma'am/Sir, umaapaw po yung inidoro. Sana maayos agad.",plumbing_water_emergency,plumbing_water_emergency-tl-0-3
+Breaker keeps tripping,"Hi, just reporting that the circuit breaker trips every time we use the rice cooker.",electrical_issue,electrical_issue-3
+Forgot password,Good evening po. nakalimutan ko po yung password ko sa app. Salamat!,account_access_issue,account_access_issue-1
+Emergency light not working,Hindi gumagana yung emergency light sa hagdan. Kailan po pwede maayos?,safety_security,safety_security-4
+Study area,"Hi po, study area should have a schedule board kanina pa.",suggestion_feedback,suggestion_feedback-en-0-5
+Concern,"Pa-report lang po, nakalimutan ko po yung password ko sa app.",account_access_issue,account_access_issue-1
+Concern,"Hi admin, mali po yung spelling ng pangalan ko sa kontrata.",administrative_leasing_concern,administrative_leasing_concern-3
+Light,"Pa-report lang po, our light is buzzing.",electrical_issue,electrical_issue-en-1-5
+Stairs,The stairs has water damage and mold po.,structural_damage,structural_damage-en-4-3
+Concern,Room 201 here. lubog na po yung sahig malapit sa CR.,structural_damage,structural_damage-12
+Water dispenser,"Hi po, water dispenser, maagang nagsasara kanina pa.",facilities_amenities,facilities_amenities-tl-3-5
+Locker ko,"Room 102 here. locker ko, nabubuksan mula sa labas.",security_concern,security_concern-tl-2-3
+Kontrata,"Admin, kontrata, gusto ko po palitan, pa-help naman po.",administrative_leasing_concern,administrative_leasing_concern-tl-0-2
+Noise from hallway,Room 2A here. people keep shouting in the hallway during quiet hours.,noise_roommate_concern,noise_roommate_concern-9
+Tangke ng LPG,"Good morning, tangke ng LPG, may amoy sunog at usok. Pakicheck po.",fire_safety_hazard,fire_safety_hazard-tl-4-0
+Smoke detector,"Pa-report lang po, yung smoke detector namin naka-padlock.",fire_safety_hazard,fire_safety_hazard-tl-2-5
+Issue,Good evening po. papalitan ko po yung emergency contact ko. Salamat!,administrative_leasing_concern,administrative_leasing_concern-7
+Loud videoke,"Hi po, may nagvivideoke sa baba hanggang 1 AM kanina pa.",noise_roommate_concern,noise_roommate_concern-3
+Daanan sa labas,Room 204 here. walang railing po yung daanan sa labas.,safety_security,safety_security-tl-5-4
+Smoke detector,Hello! our smoke detector is locked with a padlock. Please advise.,fire_safety_hazard,fire_safety_hazard-en-2-5
+Fire exit,Our fire exit is expired po.,fire_safety_hazard,fire_safety_hazard-en-5-1
+Tiles sa sahig,Good evening po. may anay po yung tiles sa sahig. Salamat!,structural_damage,structural_damage-tl-2-5
+Water is dirty,"Good morning, brown po yung lumalabas na tubig sa gripo. Pakicheck po.",plumbing_water_emergency,plumbing_water_emergency-10
+Thank you to staff,"Hi po, salamat po kay kuya guard, sobrang bait at helpful kanina pa.",suggestion_feedback,suggestion_feedback-2
+Washing machine broken,Good evening po. the washing machine in the laundry area won't spin. Salamat!,facilities_amenities,facilities_amenities-2
+Concern,"Hi admin, there is a suspicious man waiting outside the gate every night.",security_concern,security_concern-13
+Issue,"Room 204 here. suggestion lang po, lagyan ng plants yung rooftop.",suggestion_feedback,suggestion_feedback-3
+Reset email,Room 2A here. the reset email never arrived.,account_access_issue,account_access_issue-en-3-3
+Fire extinguisher,Hello! the fire extinguisher has a burning smell and smoke. Please advise.,fire_safety_hazard,fire_safety_hazard-en-1-0
+Lobby,"Hello po, sana bukas nang mas matagal po yung lobby. Thank you.",suggestion_feedback,suggestion_feedback-tl-2-4
+Issue,"Pa-report lang po, someone is smoking inside the room, cigarette butts everywhere.",fire_safety_hazard,fire_safety_hazard-10
+Gate access card,"Hi, just reporting that my access card for the gate stopped working.",security_concern,security_concern-12
+Report,"Hi admin, my laptop went missing from my locker.",security_concern,security_concern-4
+Electric fan broken,"Hi, just reporting that the electric fan in our room stopped working.",maintenance_repairs,maintenance_repairs-4
+Bed frame,"Good morning, the bed frame is broken. Pakicheck po.",maintenance_repairs,maintenance_repairs-en-2-1
+Unsafe rooftop access,"Pa-report lang po, the rooftop door is unlocked and there is no railing.",safety_security,safety_security-11
+Saksakan,Hello! may naririnig na ugong po yung saksakan. Please advise.,electrical_issue,electrical_issue-tl-0-5
+Ceiling fan wiring,The ceiling fan stopped and the switch makes a buzzing sound.,electrical_issue,electrical_issue-10
+App error on login,"Hi po, the app shows an error page every time I sign in kanina pa.",account_access_issue,account_access_issue-5
+Roommate lights on,"Hi po, my roommate keeps the lights on all night kanina pa.",noise_roommate_concern,noise_roommate_concern-10
+Gate access card,Good evening po. gate access card was stolen. Salamat!,security_concern,security_concern-en-5-5
+Rooftop,Rooftop should stay open longer po.,suggestion_feedback,suggestion_feedback-en-1-4
+Water heater not working,"Walang mainit na tubig sa shower, yung heater ayaw gumana since yesterday.",plumbing_water_emergency,plumbing_water_emergency-12
+Electric fan,"Hi admin, electric fan needs to be replaced.",maintenance_repairs,maintenance_repairs-en-1-5
+Damaged floor tiles,The floor tiles near the door are cracked and lifting. Kailan po pwede maayos?,structural_damage,structural_damage-2
+Thank you to staff,"Salamat po kay kuya guard, sobrang bait at helpful. Kailan po pwede maayos?",suggestion_feedback,suggestion_feedback-2
+Overloaded outlet,"Hi, just reporting that sobrang daming nakasaksak sa isang outlet, baka magliyab.",fire_safety_hazard,fire_safety_hazard-8
+Patakaran sa bisita,"Hi admin, yung patakaran sa bisita namin pakilinaw po.",administrative_leasing_concern,administrative_leasing_concern-tl-5-4
+App,Good evening po. sana may halaman po yung app. Salamat!,suggestion_feedback,suggestion_feedback-tl-3-1
+Kusina,"Hi po, kusina, may amoy sunog at usok kanina pa.",fire_safety_hazard,fire_safety_hazard-tl-0-0
+Balance question,"Hi, just reporting that magkano pa po ang balance ko for this month.",billing_payment_concern,billing_payment_concern-7
+Common kitchen ref,"Ma'am/Sir, our common kitchen ref is always full. Sana maayos agad.",facilities_amenities,facilities_amenities-en-2-2
+Request,Can I get an official receipt for my deposit payment. Kailan po pwede maayos?,billing_payment_concern,billing_payment_concern-5
+Floor drain backing up,"Ma'am/Sir, umaapaw po yung floor drain sa banyo. Sana maayos agad.",plumbing_water_emergency,plumbing_water_emergency-9
+Someone tried our door,"Hi po, may nagtry buksan yung pinto namin around 2 AM kanina pa.",security_concern,security_concern-8
+Dingding,Good evening po. yung dingding namin may amag at basa. Salamat!,structural_damage,structural_damage-tl-1-3
+Concern,"Hi admin, kasama ko sa double deck, bukas ilaw buong gabi.",noise_roommate_concern,noise_roommate_concern-tl-3-5
+Door hinge squeaky,"Hi, just reporting that maingay at maluwag yung bisagra ng pinto.",maintenance_repairs,maintenance_repairs-3
+Room assignment,Our room assignment has my name misspelled.,administrative_leasing_concern,administrative_leasing_concern-en-2-1
+The kitchen,"Pa-report lang po, the kitchen should show my due date.",suggestion_feedback,suggestion_feedback-en-4-3
+Shower,"Hi admin, shower, umaapaw.",plumbing_water_emergency,plumbing_water_emergency-tl-3-3
+Rooftop,Our rooftop is too dark at night since yesterday.,safety_security,safety_security-en-4-0
+CCTV not working,The CCTV in the hallway seems to be off since yesterday.,security_concern,security_concern-5
+Concern,"Portal, hindi napapadala.",account_access_issue,account_access_issue-tl-2-4
+No evacuation map,"Hi, just reporting that walang evacuation plan na nakapaskil sa floor namin.",safety_security,safety_security-10
+Sparking outlet,"Hi, just reporting that the outlet sparked when I plugged in my charger.",electrical_issue,electrical_issue-1
+Kitchen,"Hi po, our kitchen did not go off kanina pa.",fire_safety_hazard,fire_safety_hazard-en-0-3
+Study area lights,Good evening po. can the study area stay open until midnight. Salamat!,facilities_amenities,facilities_amenities-5
+Tenant portal,"Pa-report lang po, tenant portal is locked.",account_access_issue,account_access_issue-en-2-0
+Roommate ko,Yung roommate ko namin sumisigaw kahit quiet hours.,noise_roommate_concern,noise_roommate_concern-tl-0-4
+Roof leak,"Hi admin, the roof leaks into the hallway when it rains.",structural_damage,structural_damage-4
+Roof,The roof is sagging po.,structural_damage,structural_damage-en-3-2
+Copy of contract,Can I get a copy of my lease agreement. Kailan po pwede maayos?,administrative_leasing_concern,administrative_leasing_concern-4
+Laundry area,"Admin, sana may dagdag na mesa po yung laundry area, pa-help naman po.",suggestion_feedback,suggestion_feedback-tl-5-0
+Fall hazard on stairs,Room 101 here. the stairs are slippery and there is no handrail on one side.,safety_security,safety_security-0
+Request,"Ma'am/Sir, may nagluluto gamit ang butane stove sa loob ng kwarto. Sana maayos agad.",fire_safety_hazard,fire_safety_hazard-4
+Microwave not working,The microwave in the pantry does not heat po.,facilities_amenities,facilities_amenities-6
+Verification code,"Pa-report lang po, hindi dumarating yung verification code sa email ko.",account_access_issue,account_access_issue-9
+Cracked window glass,"Good morning, the window glass in our room is cracked. Pakicheck po.",structural_damage,structural_damage-11
+Lobby,Room 305 here. sana may schedule board po yung lobby.,suggestion_feedback,suggestion_feedback-tl-2-5
+Report,"Good morning, someone is smoking inside the room, cigarette butts everywhere. Pakicheck po.",fire_safety_hazard,fire_safety_hazard-10
+Unsafe walkway,Hello! may nakaharang na gamit sa daanan papunta sa exit. Please advise.,safety_security,safety_security-2
+Verification code,"Pa-report lang po, our verification code is locked.",account_access_issue,account_access_issue-en-4-0
+Report,The WiFi on the 2nd floor drops every few minutes.,facilities_amenities,facilities_amenities-0
+Concern,"Hello po, I was charged twice for this month's electricity bill. Thank you.",billing_payment_concern,billing_payment_concern-1
+Kabilang kwarto,"Ma'am/Sir, nagdadala ng bisita sa gabi po yung kabilang kwarto. Sana maayos agad.",noise_roommate_concern,noise_roommate_concern-tl-1-3
+Drawer stuck,Room 2A here. my drawer is stuck and won't open.,maintenance_repairs,maintenance_repairs-8
+Outlet,"Ma'am/Sir, outlet keeps tripping. Sana maayos agad.",electrical_issue,electrical_issue-en-0-3
+Lease,"Hi po, yung lease namin mali ang pangalan ko kanina pa.",administrative_leasing_concern,administrative_leasing_concern-tl-1-1
+Guest policy,The guest policy has my name misspelled since yesterday.,administrative_leasing_concern,administrative_leasing_concern-en-5-1
+Issue,"Hello po, the ceiling fan stopped and the switch makes a buzzing sound. Thank you.",electrical_issue,electrical_issue-10
+Report,"Hello po, may nakalawit na wire malapit sa switch ng ilaw. Thank you.",electrical_issue,electrical_issue-7
+Report,"Admin, pwede po bang mag-overnight yung kapatid ko this weekend, pa-help naman po.",administrative_leasing_concern,administrative_leasing_concern-5
+Gas leak smell,"Hello po, amoy gas po sa kusina, baka may leak. Thank you.",fire_safety_hazard,fire_safety_hazard-5
+Fire alarm not working,"Hi admin, the fire alarm did not ring during the drill.",fire_safety_hazard,fire_safety_hazard-6
+GCash reference number,"Hi, just reporting that na-upload ko na po yung screenshot pero hindi pa rin confirmed.",billing_payment_concern,billing_payment_concern-11
+Aircon leaking water,Tumutulo po yung tubig sa aircon. Kailan po pwede maayos?,maintenance_repairs,maintenance_repairs-5
+Issue,Good evening po. the study chair in our room has a broken leg. Salamat!,maintenance_repairs,maintenance_repairs-6
+Common area floor,Room 305 here. the common area floor is blocked by boxes.,safety_security,safety_security-en-3-2
+Bathroom flooding,"Ma'am/Sir, the bathroom floor is flooding from the toilet. Sana maayos agad.",plumbing_water_emergency,plumbing_water_emergency-11
+Exposed wires,"Pa-report lang po, there are exposed wires near the bathroom light.",electrical_issue,electrical_issue-13
+Issue,"Ma'am/Sir, the sliding window is hard to close and gets stuck. Sana maayos agad.",maintenance_repairs,maintenance_repairs-11
+Wrong room on my account,Room 101 here. ibang room po yung nakalagay sa profile ko.,account_access_issue,account_access_issue-8
+Emergency light not working,Good evening po. hindi gumagana yung emergency light sa hagdan. Salamat!,safety_security,safety_security-4
+Roommate lights on,"Pa-report lang po, my roommate keeps the lights on all night.",noise_roommate_concern,noise_roommate_concern-10
+Fire alarm not working,The fire alarm did not ring during the drill since yesterday.,fire_safety_hazard,fire_safety_hazard-6
+LPG tank leaking,"Hi po, the LPG tank in the kitchen is hissing kanina pa.",fire_safety_hazard,fire_safety_hazard-11
+Floor drain backing up,"Hi admin, umaapaw po yung floor drain sa banyo.",plumbing_water_emergency,plumbing_water_emergency-9
+Wrong amount on bill,Hello! the amount on my bill is higher than what we agreed on. Please advise.,billing_payment_concern,billing_payment_concern-2
+The laundry area,The laundry area would be nicer with plants. Kailan po pwede maayos?,suggestion_feedback,suggestion_feedback-en-5-1
+Socket near my bed,Our socket near my bed is sparking. Kailan po pwede maayos?,electrical_issue,electrical_issue-en-4-1
+Frame ng bintana,Yung frame ng bintana namin may anay po.,structural_damage,structural_damage-tl-5-5
+Account ko,"Ma'am/Sir, hindi dumating po yung account ko. Sana maayos agad.",account_access_issue,account_access_issue-tl-0-3
+The group in the lounge,"Pa-report lang po, the group in the lounge brings visitors late at night.",noise_roommate_concern,noise_roommate_concern-en-5-3
+Issue,"Pa-report lang po, my deposit was rejected.",billing_payment_concern,billing_payment_concern-en-4-3
+Reset link not received,"Hi admin, I did not receive the password reset email.",account_access_issue,account_access_issue-2
+Rooftop,"Rooftop, sana bukas nang mas matagal. Kailan po pwede maayos?",suggestion_feedback,suggestion_feedback-tl-1-4
+Concern,"Admin, the rooftop door is unlocked and there is no railing, pa-help naman po.",safety_security,safety_security-11
+Balcony railing loose,"Hi, just reporting that maluwag na po yung railing sa balcony.",structural_damage,structural_damage-10
+Gym equipment broken,"Hi admin, the treadmill in the gym is broken.",facilities_amenities,facilities_amenities-8
+Ref sa kusina,"Hi, just reporting that ref sa kusina, walang laman.",facilities_amenities,facilities_amenities-tl-2-3
+No water,"Hello po, walang tubig sa CR since this morning. Thank you.",plumbing_water_emergency,plumbing_water_emergency-1
+Roommate plays loud music,Hello! my roommate plays loud music while I'm studying. Please advise.,noise_roommate_concern,noise_roommate_concern-1
+Flames from stove,"Hi po, nagkaapoy po yung kalan sa common kitchen kanina pa.",fire_safety_hazard,fire_safety_hazard-13
+Noisy neighbors,May maingay po sa kabilang room past midnight since yesterday.,noise_roommate_concern,noise_roommate_concern-0
+Broken cabinet door,"Pa-report lang po, sira po yung pinto ng cabinet ko, natanggal yung bisagra.",maintenance_repairs,maintenance_repairs-1
+Leaking faucet,The faucet in the bathroom keeps dripping. Kailan po pwede maayos?,plumbing_water_emergency,plumbing_water_emergency-2
+Early termination,"I need to end my contract early because of work, what are the terms since yesterday.",administrative_leasing_concern,administrative_leasing_concern-6
+Report,"Hello! sira po yung pinto ng cabinet ko, natanggal yung bisagra. Please advise.",maintenance_repairs,maintenance_repairs-1
+Concern,Gusto ko po palitan po yung lease. Kailan po pwede maayos?,administrative_leasing_concern,administrative_leasing_concern-tl-1-2
+Request,Our circuit breaker is sparking.,electrical_issue,electrical_issue-en-3-1
+Chair is broken,"Good morning, the study chair in our room has a broken leg. Pakicheck po.",maintenance_repairs,maintenance_repairs-6
+Notifications not showing,Hello! I don't get notifications on my account anymore. Please advise.,account_access_issue,account_access_issue-12
+Roommate not cleaning,"Ma'am/Sir, hindi naglilinis yung roommate ko, ang kalat ng room. Sana maayos agad.",noise_roommate_concern,noise_roommate_concern-6
+Rooftop,"Hi po, rooftop, sana may dagdag na mesa kanina pa.",suggestion_feedback,suggestion_feedback-tl-1-0
+Page not loading,"Hi po, the dashboard page keeps loading and never opens kanina pa.",account_access_issue,account_access_issue-7
+Staircase,"Pa-report lang po, the staircase is slippery and someone fell.",safety_security,safety_security-en-1-1
+Aircon remote missing,"Pa-report lang po, sira yung remote ng aircon, hindi ma-adjust.",maintenance_repairs,maintenance_repairs-12
+Stray dogs near gate,There are aggressive stray dogs near the gate at night po.,safety_security,safety_security-6
+Shower,Yung shower namin mabaho. Kailan po pwede maayos?,plumbing_water_emergency,plumbing_water_emergency-tl-3-5
+Light bulb busted,"Good morning, pundido po yung ilaw sa kwarto namin. Pakicheck po.",electrical_issue,electrical_issue-2
+Locker cannot lock,"Pa-report lang po, my locker lock is broken, I can't secure my things.",security_concern,security_concern-7
+Suggestion for gym,"Pa-report lang po, it would be nice to have a small gym area.",suggestion_feedback,suggestion_feedback-1
+Study area,"Hi admin, sobrang bagal po yung study area.",facilities_amenities,facilities_amenities-tl-5-0
+Feedback on cleaning,Room 305 here. the cleaning staff did a great job this week.,suggestion_feedback,suggestion_feedback-5
+The people in the hallway,"Hi po, our the people in the hallway is very noisy at night kanina pa.",noise_roommate_concern,noise_roommate_concern-en-4-0
+Curtain rod,"Good morning, curtain rod is not working. Pakicheck po.",maintenance_repairs,maintenance_repairs-en-5-0
+Fire alarm,"Admin, fire alarm is leaking gas, pa-help naman po.",fire_safety_hazard,fire_safety_hazard-en-3-4
+Electric fan broken,Room 201 here. the electric fan in our room stopped working.,maintenance_repairs,maintenance_repairs-4
+Account,Our account keeps showing an error since yesterday.,account_access_issue,account_access_issue-en-0-2
+App login,App login is not working.,account_access_issue,account_access_issue-en-5-1
+Clogged toilet,"Ma'am/Sir, barado po yung inidoro sa CR namin. Sana maayos agad.",plumbing_water_emergency,plumbing_water_emergency-0
+Window latch broken,"Admin, the window latch is broken, anyone can open it from outside, pa-help naman po.",security_concern,security_concern-9
+Clogged toilet,Barado po yung inidoro sa CR namin since yesterday.,plumbing_water_emergency,plumbing_water_emergency-0
+My deposit,My deposit is not showing as paid.,billing_payment_concern,billing_payment_concern-en-4-0
+Ilaw,"Admin, yung ilaw namin sobrang init, pa-help naman po.",electrical_issue,electrical_issue-tl-1-4
+Fire alarm,"Hi po, yung fire alarm namin may singaw ng gas kanina pa.",fire_safety_hazard,fire_safety_hazard-tl-3-4
+Noisy neighbors,"Ma'am/Sir, may maingay po sa kabilang room past midnight. Sana maayos agad.",noise_roommate_concern,noise_roommate_concern-0
+Smoke in hallway,"Good morning, may usok sa hallway, parang may nasusunog. Pakicheck po.",fire_safety_hazard,fire_safety_hazard-0
+Kama,Yung kama namin natanggal po.,maintenance_repairs,maintenance_repairs-tl-2-4
+The people in the hallway,"Hi admin, the people in the hallway uses my things without asking.",noise_roommate_concern,noise_roommate_concern-en-4-2
+Outlet,Outlet is buzzing po.,electrical_issue,electrical_issue-en-0-5
+Window won't close,"Admin, the sliding window is hard to close and gets stuck, pa-help naman po.",maintenance_repairs,maintenance_repairs-11
+Issue,"Good morning, smoke detector has a burning smell and smoke. Pakicheck po.",fire_safety_hazard,fire_safety_hazard-en-2-0
+Ilaw,"Admin, walang kuryente po yung ilaw, pa-help naman po.",electrical_issue,electrical_issue-tl-1-0
+Wrong amount on bill,"Hi, just reporting that the amount on my bill is higher than what we agreed on.",billing_payment_concern,billing_payment_concern-2
+Inidoro,Yung inidoro namin tumutulo. Kailan po pwede maayos?,plumbing_water_emergency,plumbing_water_emergency-tl-0-0
+Laundry area,"Admin, sana makita ang due date po yung laundry area, pa-help naman po.",suggestion_feedback,suggestion_feedback-tl-5-3
+Kisame,"Ma'am/Sir, kisame, tumutulo tuwing umuulan. Sana maayos agad.",structural_damage,structural_damage-tl-0-1
+Account locked,Hello! na-lock po yung account ko after ilang tries. Please advise.,account_access_issue,account_access_issue-3
+Curtain rod,The curtain rod is making a loud noise since yesterday.,maintenance_repairs,maintenance_repairs-en-5-3
+Wiring in the ceiling,"Hi po, wiring in the ceiling is overheating kanina pa.",electrical_issue,electrical_issue-en-5-4
+Mga tao sa hallway,"Ma'am/Sir, yung mga tao sa hallway namin sumisigaw kahit quiet hours. Sana maayos agad.",noise_roommate_concern,noise_roommate_concern-tl-4-4
+Gripo,Sobrang hina ng tubig po yung gripo po.,plumbing_water_emergency,plumbing_water_emergency-tl-1-4
+The tenants upstairs,"Hello po, our the tenants upstairs shouts during quiet hours. Thank you.",noise_roommate_concern,noise_roommate_concern-en-2-4
+Daanan sa labas,Room 201 here. yung daanan sa labas namin may basag na bubog.,safety_security,safety_security-tl-5-3
+Garbage not collected,"Hello po, hindi pa nakukuha yung basura sa common area. Thank you.",facilities_amenities,facilities_amenities-11
+Password,The password is not working since yesterday.,account_access_issue,account_access_issue-en-1-1
+Report,"Good morning, the circuit breaker trips every time we use the rice cooker. Pakicheck po.",electrical_issue,electrical_issue-3
+Lounge TV,"Pa-report lang po, lounge TV is very slow.",facilities_amenities,facilities_amenities-en-4-0
+CCTV,"Hi admin, CCTV, may nagtangkang buksan.",security_concern,security_concern-tl-4-2
+Room assignment,"Admin, gusto ko po i-renew po yung room assignment, pa-help naman po.",administrative_leasing_concern,administrative_leasing_concern-tl-2-0
+Stairs,Hello! stairs has a big crack. Please advise.,structural_damage,structural_damage-en-4-0
+Cannot log in,"Room 3B here. I can't log in to my NEST account, it says wrong password.",account_access_issue,account_access_issue-0
+Cabinet door,"Hi po, cabinet door needs repair kanina pa.",maintenance_repairs,maintenance_repairs-en-3-2
+Switch not working,The light switch in the hallway does nothing.,electrical_issue,electrical_issue-8
+Login sa app,Yung login sa app namin hindi napapadala. Kailan po pwede maayos?,account_access_issue,account_access_issue-tl-5-4
+Survey idea,Hello! maybe do a monthly survey so tenants can give feedback. Please advise.,suggestion_feedback,suggestion_feedback-13
+Report,"Admin, nahulog po yung kurtina at yung rod, pa-help naman po.",maintenance_repairs,maintenance_repairs-7
+Report,Room 3B here. the floor tiles near the door are cracked and lifting.,structural_damage,structural_damage-2
+Light switch,"Hi, just reporting that our light switch keeps flickering.",electrical_issue,electrical_issue-en-2-2
+Leaking pipe under sink,Room 3B here. may tagas sa tubo sa ilalim ng lababo.,plumbing_water_emergency,plumbing_water_emergency-7
+Socket near my bed,"Good morning, socket near my bed has no power. Pakicheck po.",electrical_issue,electrical_issue-en-4-0
+Pipe under the sink,"Pa-report lang po, the pipe under the sink has very low pressure.",plumbing_water_emergency,plumbing_water_emergency-en-4-4
+Missing belongings,Room 305 here. my laptop went missing from my locker.,security_concern,security_concern-4
+Electric fan,"Hi, just reporting that our electric fan is broken.",maintenance_repairs,maintenance_repairs-en-1-1
+Laundry area,"Laundry area, sana may halaman since yesterday.",suggestion_feedback,suggestion_feedback-tl-5-1
+Request,"Good morning, singil sa tubig, wala pa pong official receipt. Pakicheck po.",billing_payment_concern,billing_payment_concern-tl-3-5
+Sink,Our sink is overflowing.,plumbing_water_emergency,plumbing_water_emergency-en-2-3
+Noise from hallway,"Pa-report lang po, people keep shouting in the hallway during quiet hours.",noise_roommate_concern,noise_roommate_concern-9
+Rooftop,Rooftop should have a schedule board po.,suggestion_feedback,suggestion_feedback-en-1-5
+Recycling bins,"Admin, suggest ko po maglagay ng recycling bins, pa-help naman po.",suggestion_feedback,suggestion_feedback-9
+Concern,My bunkmate plays loud music.,noise_roommate_concern,noise_roommate_concern-en-3-1
+Electric bill too high,"Ma'am/Sir, ang laki po ng singil sa kuryente ngayong buwan, pa-explain po. Sana maayos agad.",billing_payment_concern,billing_payment_concern-6
+Need repainting,"Hello po, the walls of our room need repainting. Thank you.",maintenance_repairs,maintenance_repairs-9
+Help po,May basag na bubog po yung emergency exit.,safety_security,safety_security-tl-2-3
+Lease agreement,"Hi admin, our lease agreement has my name misspelled.",administrative_leasing_concern,administrative_leasing_concern-en-1-1
+Emergency exit,Our emergency exit is blocked by boxes since yesterday.,safety_security,safety_security-en-2-2
+Termites in wall,"Hi, just reporting that may anay po sa dingding at sa pintuan.",structural_damage,structural_damage-13
+Logged out automatically,"Hi, just reporting that I keep getting logged out of the tenant portal.",account_access_issue,account_access_issue-10
+Lease agreement,Good evening po. our lease agreement needs clarification. Salamat!,administrative_leasing_concern,administrative_leasing_concern-en-1-4
+Wall paint peeling with moisture,The wall is wet and the paint is bubbling and peeling po.,structural_damage,structural_damage-7
+Dingding,"Dingding, tumutulo tuwing umuulan. Kailan po pwede maayos?",structural_damage,structural_damage-tl-1-1
+Someone cooking in room,"Admin, may nagluluto gamit ang butane stove sa loob ng kwarto, pa-help naman po.",fire_safety_hazard,fire_safety_hazard-4
+Concern,"Hi, just reporting that my bunkmate is very noisy at night.",noise_roommate_concern,noise_roommate_concern-en-3-0
+Reset email,"Pa-report lang po, the reset email is locked.",account_access_issue,account_access_issue-en-3-0
+Main gate left open,"Hi admin, the main gate was left open all night.",security_concern,security_concern-2
+Gas leak smell,"Amoy gas po sa kusina, baka may leak. Kailan po pwede maayos?",fire_safety_hazard,fire_safety_hazard-5
+GCash payment ko,"Good morning, yung GCash payment ko namin mali po ang halaga. Pakicheck po.",billing_payment_concern,billing_payment_concern-tl-1-2
+Request,"Admin, the app shows an error page every time I sign in, pa-help naman po.",account_access_issue,account_access_issue-5
+Verification code,The verification code is not working po.,account_access_issue,account_access_issue-en-4-1
+Request,Hello! the study chair in our room has a broken leg. Please advise.,maintenance_repairs,maintenance_repairs-6
+The people in the hallway,Good evening po. the people in the hallway brings visitors late at night. Salamat!,noise_roommate_concern,noise_roommate_concern-en-4-3
+Concern,Ceiling has water damage and mold. Kailan po pwede maayos?,structural_damage,structural_damage-en-0-3
+My roommate,"Hi admin, my roommate is very noisy at night.",noise_roommate_concern,noise_roommate_concern-en-0-0
+Hagdan,"Hi po, hagdan, nagkakasira na kanina pa.",structural_damage,structural_damage-tl-4-4
+Request,"Good morning, the shower head is broken and sprays everywhere. Pakicheck po.",plumbing_water_emergency,plumbing_water_emergency-8
+Compliment,"Pa-report lang po, very happy with the place, thank you for the quick repairs.",suggestion_feedback,suggestion_feedback-10
+LPG tank,LPG tank has a burning smell and smoke po.,fire_safety_hazard,fire_safety_hazard-en-4-0
+The group in the lounge,The group in the lounge keeps the lights on all night.,noise_roommate_concern,noise_roommate_concern-en-5-5
+Broken door lock,"Hi, just reporting that hindi po nagla-lock nang maayos ang pinto ng room.",security_concern,security_concern-0
+Concern,"Pa-report lang po, walang signal po yung TV sa lounge.",facilities_amenities,facilities_amenities-tl-4-4
+Change email,"Admin, I want to change the email on my account, pa-help naman po.",account_access_issue,account_access_issue-4
+Visitors without logbook,"Good morning, may mga bisita na hindi nag-log in sa guard. Pakicheck po.",security_concern,security_concern-11
+Move-out date,"Move-out date, mali ang pangalan ko since yesterday.",administrative_leasing_concern,administrative_leasing_concern-tl-3-1
+Kurtina,"Pa-report lang po, sira na po yung kurtina.",maintenance_repairs,maintenance_repairs-tl-5-1
+Concern,Room 2A here. walang fire extinguisher sa 3rd floor.,fire_safety_hazard,fire_safety_hazard-9
+Lobby TV not working,"Good morning, the TV in the lounge has no signal. Pakicheck po.",facilities_amenities,facilities_amenities-12
+Report,"Hi, just reporting that mainit po yung saksakan kahit walang nakasaksak.",electrical_issue,electrical_issue-6
+CCTV,"Hi admin, yung CCTV namin nabubuksan mula sa labas.",security_concern,security_concern-tl-4-3
+Kurtina,Good evening po. ayaw gumana po yung kurtina. Salamat!,maintenance_repairs,maintenance_repairs-tl-5-0
+Penalty on my account,"Hi admin, there is a penalty charge on my account that I don't understand.",billing_payment_concern,billing_payment_concern-12
+GCash payment ko,"Pa-report lang po, may dagdag na multa po yung GCash payment ko.",billing_payment_concern,billing_payment_concern-tl-1-4
+Verification code,Hindi napapadala po yung verification code po.,account_access_issue,account_access_issue-tl-4-4
+Injury in common area,"Admin, nadulas po ako sa hagdan, kailangan po ng anti-slip, pa-help naman po.",safety_security,safety_security-12
+More outlets in study area,Suggestion: add more outlets in the study area for laptops po.,suggestion_feedback,suggestion_feedback-12
+The app,The app would be nicer with plants since yesterday.,suggestion_feedback,suggestion_feedback-en-3-1
+Crack in wall,"Hi admin, there is a big crack forming on our bedroom wall.",structural_damage,structural_damage-1
+Move-out date,"Hi po, the move-out date I want to ask about kanina pa.",administrative_leasing_concern,administrative_leasing_concern-en-3-5
+Tenant portal,The tenant portal never arrived. Kailan po pwede maayos?,account_access_issue,account_access_issue-en-2-3
+Fire alarm not working,"Good morning, the fire alarm did not ring during the drill. Pakicheck po.",fire_safety_hazard,fire_safety_hazard-6
+Smelly drain,"Hello po, the drain smells like sewage. Thank you.",plumbing_water_emergency,plumbing_water_emergency-13
+Water dispenser empty,Walang laman yung water dispenser sa lobby po.,facilities_amenities,facilities_amenities-4
+Double charge,"Hi po, I was charged twice for this month's electricity bill kanina pa.",billing_payment_concern,billing_payment_concern-1
+Gripo,"Hi admin, yung gripo namin mabaho.",plumbing_water_emergency,plumbing_water_emergency-tl-1-5
+Balcony railing loose,Maluwag na po yung railing sa balcony.,structural_damage,structural_damage-10
+Lost key,"Hello po, nawala ko po yung susi ng kwarto, pa-duplicate po. Thank you.",security_concern,security_concern-1
+Issue,My deposit needs an official receipt.,billing_payment_concern,billing_payment_concern-en-4-5
+Tubo sa ilalim ng lababo,"Hi po, sobrang hina ng tubig po yung tubo sa ilalim ng lababo kanina pa.",plumbing_water_emergency,plumbing_water_emergency-tl-4-4
+Daanan sa labas,"Daanan sa labas, delikado daanan since yesterday.",safety_security,safety_security-tl-5-5
+Contract renewal,"Ma'am/Sir, I would like to renew my contract for another six months. Sana maayos agad.",administrative_leasing_concern,administrative_leasing_concern-0
+Lababo,"Good morning, lababo, tumutulo. Pakicheck po.",plumbing_water_emergency,plumbing_water_emergency-tl-2-0
+Partial payment,"Room 101 here. pwede po ba partial payment muna this month, short lang po.",billing_payment_concern,billing_payment_concern-13
+Termites in wall,Hello! may anay po sa dingding at sa pintuan. Please advise.,structural_damage,structural_damage-13
+Emergency exit,"Hi admin, emergency exit, may nakaharang.",safety_security,safety_security-tl-2-2
+Concern,"Hello po, hindi gumagana po yung washing machine. Thank you.",facilities_amenities,facilities_amenities-tl-1-1
+Issue,"Hi po, WiFi has no signal kanina pa.",facilities_amenities,facilities_amenities-en-0-4
+The app,Good evening po. the app should show my due date. Salamat!,suggestion_feedback,suggestion_feedback-en-3-3
+Request,"Admin, how about a movie night for tenants once a month, pa-help naman po.",suggestion_feedback,suggestion_feedback-7
+Aircon,"Hi, just reporting that the aircon is broken.",maintenance_repairs,maintenance_repairs-en-0-1
+Roommate uses my things,"Ma'am/Sir, ginagamit ng roommate ko yung gamit ko nang walang paalam. Sana maayos agad.",noise_roommate_concern,noise_roommate_concern-2
+Fire alarm,The fire alarm did not go off.,fire_safety_hazard,fire_safety_hazard-en-3-3
+Smelly drain,The drain smells like sewage po.,plumbing_water_emergency,plumbing_water_emergency-13
+Light,Hello! our light keeps flickering. Please advise.,electrical_issue,electrical_issue-en-1-2
+First aid kit empty,Room 101 here. the first aid kit on our floor is empty.,safety_security,safety_security-3
+Issue,Yung saksakan namin laging nagti-trip po.,electrical_issue,electrical_issue-tl-0-3
+Smoke detector beeping,"Hello po, the smoke detector keeps beeping, battery might be low. Thank you.",fire_safety_hazard,fire_safety_hazard-2
+Concern,Room 101 here. I need a certificate that I am staying here for my school.,administrative_leasing_concern,administrative_leasing_concern-10
+Ilaw,"Admin, kumukurap-kurap po yung ilaw, pa-help naman po.",electrical_issue,electrical_issue-tl-1-2
+Help po,Room 3B here. the microwave in the pantry does not heat.,facilities_amenities,facilities_amenities-6
+Aircon leaking water,"Admin, tumutulo po yung tubig sa aircon, pa-help naman po.",maintenance_repairs,maintenance_repairs-5
+Contract,"Admin, contract needs to be changed, pa-help naman po.",administrative_leasing_concern,administrative_leasing_concern-en-0-2
+Change email,"Hi po, I want to change the email on my account kanina pa.",account_access_issue,account_access_issue-4
+Tubo sa ilalim ng lababo,"Good morning, yung tubo sa ilalim ng lababo namin walang tubig. Pakicheck po.",plumbing_water_emergency,plumbing_water_emergency-tl-4-2
+Issue,"Room 204 here. pinto ng cabinet, natanggal.",maintenance_repairs,maintenance_repairs-tl-3-4
+Rooftop,"Hello po, yung rooftop namin sana may lagayan ng bike. Thank you.",suggestion_feedback,suggestion_feedback-tl-1-2
+Someone cooking in room,"Hi, just reporting that may nagluluto gamit ang butane stove sa loob ng kwarto.",fire_safety_hazard,fire_safety_hazard-4
+Roof leak,The roof leaks into the hallway when it rains since yesterday.,structural_damage,structural_damage-4
+Dingding,"Hi po, yung dingding namin may anay kanina pa.",structural_damage,structural_damage-tl-1-5
+Loose wiring,May nakalawit na wire malapit sa switch ng ilaw.,electrical_issue,electrical_issue-7
+Fire exit locked,"Hi po, naka-padlock po yung fire exit sa likod kanina pa.",fire_safety_hazard,fire_safety_hazard-12
+The laundry area,"Hi admin, the laundry area should have a bike rack.",suggestion_feedback,suggestion_feedback-en-5-2
+Report,"Admin, rooftop has broken glass on it, pa-help naman po.",safety_security,safety_security-en-4-3
+Study area,"Hi, just reporting that the study area should have a bike rack.",suggestion_feedback,suggestion_feedback-en-0-2
+Broken door lock,Hindi po nagla-lock nang maayos ang pinto ng room.,security_concern,security_concern-0
+Survey idea,"Hi, just reporting that maybe do a monthly survey so tenants can give feedback.",suggestion_feedback,suggestion_feedback-13
+TV sa lounge,Yung TV sa lounge namin maagang nagsasara po.,facilities_amenities,facilities_amenities-tl-4-5
+Concern,My drawer is stuck and won't open since yesterday.,maintenance_repairs,maintenance_repairs-8
+Extend stay,Mag-e-extend po ako ng isang buwan pa since yesterday.,administrative_leasing_concern,administrative_leasing_concern-11
+Bigger study table,Sana may mas malaking study table sa lobby since yesterday.,suggestion_feedback,suggestion_feedback-0
+Drain sa banyo,Yung drain sa banyo namin barado since yesterday.,plumbing_water_emergency,plumbing_water_emergency-tl-5-1
+Bubong,Yung bubong namin nagkakasira na.,structural_damage,structural_damage-tl-3-4
+Stairs damaged,Sira na po yung isang baitang ng hagdan sa 2nd floor since yesterday.,structural_damage,structural_damage-6
+Request,"Ma'am/Sir, outlet sa tabi ng kama, nag-spark po. Sana maayos agad.",electrical_issue,electrical_issue-tl-4-1
+Contract renewal,"Ma'am/Sir, I would like to renew my contract for another six months. Sana maayos agad.",administrative_leasing_concern,administrative_leasing_concern-0
+Pinto ng cabinet,"Hello po, maingay na po yung pinto ng cabinet. Thank you.",maintenance_repairs,maintenance_repairs-tl-3-3
+Walkway outside,Room 204 here. our walkway outside is unsafe to walk on.,safety_security,safety_security-en-5-5
+Smoke in hallway,"Hi admin, may usok sa hallway, parang may nasusunog.",fire_safety_hazard,fire_safety_hazard-0
+Report,Hello! app login keeps showing an error. Please advise.,account_access_issue,account_access_issue-en-5-2
+Tangke ng LPG,Yung tangke ng LPG namin naka-padlock.,fire_safety_hazard,fire_safety_hazard-tl-4-5
+Visitors without logbook,Good evening po. may mga bisita na hindi nag-log in sa guard. Salamat!,security_concern,security_concern-11
+Kitchen,"Hi admin, our kitchen has a burning smell and smoke.",fire_safety_hazard,fire_safety_hazard-en-0-0
+Water bill computation,Paano po kinompute yung water bill namin sa room. Kailan po pwede maayos?,billing_payment_concern,billing_payment_concern-9
+Account ko,"Good morning, account ko, lagi akong nalo-logout. Pakicheck po.",account_access_issue,account_access_issue-tl-0-5
+Gripo,Walang tubig po yung gripo po.,plumbing_water_emergency,plumbing_water_emergency-tl-1-2
+The laundry area,"Admin, the laundry area should show my due date, pa-help naman po.",suggestion_feedback,suggestion_feedback-en-5-3
+House rules clarification,"Good morning, what time is the curfew on weekends. Pakicheck po.",administrative_leasing_concern,administrative_leasing_concern-8
+Bubong,Good evening po. yung bubong namin may amag at basa. Salamat!,structural_damage,structural_damage-tl-3-3
+Kitchen,Kitchen is leaking gas. Kailan po pwede maayos?,fire_safety_hazard,fire_safety_hazard-en-0-4
+Kusina,"Pa-report lang po, yung kusina namin sana bukas nang mas matagal.",suggestion_feedback,suggestion_feedback-tl-4-4
+Patakaran sa bisita,"Hi admin, yung patakaran sa bisita namin gusto ko po iusog.",administrative_leasing_concern,administrative_leasing_concern-tl-5-3
+Rejected payment,"Bakit po na-reject yung payment ko, nagbayad naman po ako.",billing_payment_concern,billing_payment_concern-3
+Aircon,"Good morning, our aircon is not working. Pakicheck po.",maintenance_repairs,maintenance_repairs-en-0-0
+No fire extinguisher,"Hi po, walang fire extinguisher sa 3rd floor kanina pa.",fire_safety_hazard,fire_safety_hazard-9
+App error on login,The app shows an error page every time I sign in. Kailan po pwede maayos?,account_access_issue,account_access_issue-5
+Need official receipt,Room 201 here. can I get an official receipt for my deposit payment.,billing_payment_concern,billing_payment_concern-5
+Account ko,"Good morning, yung account ko namin hindi napapadala. Pakicheck po.",account_access_issue,account_access_issue-tl-0-4
+My deposit,My deposit has the wrong amount.,billing_payment_concern,billing_payment_concern-en-4-2
+TV sa lounge,"TV sa lounge, walang laman.",facilities_amenities,facilities_amenities-tl-4-3
+Request,"Ma'am/Sir, light has no power. Sana maayos agad.",electrical_issue,electrical_issue-en-1-0
+Fire extinguisher expired,The fire extinguisher on our floor is already expired since yesterday.,fire_safety_hazard,fire_safety_hazard-1
+Floor tiles,"Hi admin, the floor tiles has water damage and mold.",structural_damage,structural_damage-en-2-3
+Stranger in building,"Hi, just reporting that may hindi kilalang tao na pumasok sa building kagabi.",security_concern,security_concern-3
+Kitchen,The kitchen keeps beeping since yesterday.,fire_safety_hazard,fire_safety_hazard-en-0-2
+Circuit breaker,Our circuit breaker keeps tripping. Kailan po pwede maayos?,electrical_issue,electrical_issue-en-3-3
+Water stain on ceiling,"Admin, may mantsa ng tubig at amag sa kisame, pa-help naman po.",structural_damage,structural_damage-5
+Drain sa banyo,"Pa-report lang po, yung drain sa banyo namin mabaho.",plumbing_water_emergency,plumbing_water_emergency-tl-5-5
+Thank you to staff,"Good morning, salamat po kay kuya guard, sobrang bait at helpful. Pakicheck po.",suggestion_feedback,suggestion_feedback-2
+Bed frame broken,"Hi po, the bed frame is broken and the mattress is sagging kanina pa.",maintenance_repairs,maintenance_repairs-2
+Request,"Hello! WiFi, hindi gumagana. Please advise.",facilities_amenities,facilities_amenities-tl-0-1
+Help po,"Good morning, yung login sa app namin na-lock po. Pakicheck po.",account_access_issue,account_access_issue-tl-5-0
+Party in other room,"Good morning, there is a party in room 305 and it's very noisy. Pakicheck po.",noise_roommate_concern,noise_roommate_concern-12
+Report,"Good morning, yung roommate ko namin bukas ilaw buong gabi. Pakicheck po.",noise_roommate_concern,noise_roommate_concern-tl-0-5
+Kurtina,"Admin, kurtina, kailangan palitan, pa-help naman po.",maintenance_repairs,maintenance_repairs-tl-5-5
+Guard not at post,"Ma'am/Sir, walang guard sa entrance kagabi mga 11 PM. Sana maayos agad.",security_concern,security_concern-6
+Common kitchen ref,"Hello po, common kitchen ref has no signal. Thank you.",facilities_amenities,facilities_amenities-en-2-4
+Request,"Hi, just reporting that fire exit, hindi tumunog.",fire_safety_hazard,fire_safety_hazard-tl-5-3
+Forgot password,"Admin, nakalimutan ko po yung password ko sa app, pa-help naman po.",account_access_issue,account_access_issue-1
+Fall hazard on stairs,Good evening po. the stairs are slippery and there is no handrail on one side. Salamat!,safety_security,safety_security-0
+Hallway,Room 3B here. the hallway has no railing.,safety_security,safety_security-en-0-4
+Pinto ng cabinet,"Hi admin, yung pinto ng cabinet namin sira na.",maintenance_repairs,maintenance_repairs-tl-3-1
+Water bill computation,Room 2A here. paano po kinompute yung water bill namin sa room.,billing_payment_concern,billing_payment_concern-9
+Water stain on ceiling,"Good morning, may mantsa ng tubig at amag sa kisame. Pakicheck po.",structural_damage,structural_damage-5
+Profile photo upload,Good evening po. ayaw mag-upload ng profile picture ko sa account. Salamat!,account_access_issue,account_access_issue-13
+Upuan,Ayaw gumana po yung upuan po.,maintenance_repairs,maintenance_repairs-tl-4-0
+Help po,"Hi po, the common kitchen ref is very slow kanina pa.",facilities_amenities,facilities_amenities-en-2-0
+Lock ng pinto,"Lock ng pinto, nanakaw po.",security_concern,security_concern-tl-0-5
+Door hinge squeaky,Room 2A here. maingay at maluwag yung bisagra ng pinto.,maintenance_repairs,maintenance_repairs-3
+Curtain rod,"Ma'am/Sir, the curtain rod is broken. Sana maayos agad.",maintenance_repairs,maintenance_repairs-en-5-1
+Password ko,Yung password ko namin hindi napapadala po.,account_access_issue,account_access_issue-tl-1-4
+Request,Sobrang ingay sa gabi po yung kasama ko sa double deck.,noise_roommate_concern,noise_roommate_concern-tl-3-0
+Electric fan,"Hi admin, yung electric fan namin maingay na.",maintenance_repairs,maintenance_repairs-tl-1-3
+Bubong,"Hi po, lumulubog na po yung bubong kanina pa.",structural_damage,structural_damage-tl-3-2
+Wiring in the ceiling,Hello! wiring in the ceiling keeps flickering. Please advise.,electrical_issue,electrical_issue-en-5-2
+LPG tank,The LPG tank did not go off since yesterday.,fire_safety_hazard,fire_safety_hazard-en-4-3
+Flush not working,"The toilet flush is broken, it does not refill.",plumbing_water_emergency,plumbing_water_emergency-6
+Hagdan,"Admin, yung hagdan namin sobrang dilim sa gabi, pa-help naman po.",safety_security,safety_security-tl-1-0
+Locker cannot lock,"Hi po, my locker lock is broken, I can't secure my things kanina pa.",security_concern,security_concern-7
+Study area,Yung study area namin walang signal since yesterday.,facilities_amenities,facilities_amenities-tl-5-4
+Study chair,"Hi po, our study chair is broken kanina pa.",maintenance_repairs,maintenance_repairs-en-4-1
+The group in the lounge,The group in the lounge is very noisy at night since yesterday.,noise_roommate_concern,noise_roommate_concern-en-5-0
+Window frame,Room 201 here. our window frame has a big crack.,structural_damage,structural_damage-en-5-0
+Burst pipe,"Admin, pumutok yung tubo sa tabi ng CR, bumabaha na, pa-help naman po.",plumbing_water_emergency,plumbing_water_emergency-3
+Help po,There is a strong burning smell coming from the kitchen po.,fire_safety_hazard,fire_safety_hazard-3
+Light,Our light is sparking po.,electrical_issue,electrical_issue-en-1-1
+Aircon not cooling,"Hello po, the aircon blows air but it is not cold anymore. Thank you.",maintenance_repairs,maintenance_repairs-0
+Circuit breaker,The circuit breaker is buzzing po.,electrical_issue,electrical_issue-en-3-5
+Noise from hallway,"Ma'am/Sir, people keep shouting in the hallway during quiet hours. Sana maayos agad.",noise_roommate_concern,noise_roommate_concern-9
+Socket burned smell,Room 201 here. may amoy sunog sa saksakan malapit sa study table.,electrical_issue,electrical_issue-12
+Ceiling is sagging,"Admin, lumulubog na po yung kisame sa may sulok ng room, pa-help naman po.",structural_damage,structural_damage-3
+Inidoro,"Hello po, inidoro, walang tubig. Thank you.",plumbing_water_emergency,plumbing_water_emergency-tl-0-2
+Tiles sa sahig,"Hi admin, tiles sa sahig, may malaking bitak.",structural_damage,structural_damage-tl-2-0
+Request,"Ma'am/Sir, my roommate leaves candles burning when we sleep. Sana maayos agad.",fire_safety_hazard,fire_safety_hazard-7
+Dangerous loose cabinet,"Hello po, the wall cabinet in the kitchen might fall on someone. Thank you.",safety_security,safety_security-13
+Window frame rotting,Bulok na yung kahoy ng frame ng bintana po.,structural_damage,structural_damage-8
+Gate access card,Room 201 here. our gate access card can be opened from outside.,security_concern,security_concern-en-5-3
+Someone tried our door,Room 201 here. may nagtry buksan yung pinto namin around 2 AM.,security_concern,security_concern-8
+Suggestion for gym,"Hello po, it would be nice to have a small gym area. Thank you.",suggestion_feedback,suggestion_feedback-1
+Request,"Pa-report lang po, yung move-out date namin gusto ko po i-renew.",administrative_leasing_concern,administrative_leasing_concern-tl-3-0
+Harassment outside building,May nambabastos sa labas ng boarding house tuwing gabi.,safety_security,safety_security-8
+WiFi password,What is the new WiFi password for the 3rd floor. Kailan po pwede maayos?,facilities_amenities,facilities_amenities-10
+Slippery floor,Hello! laging basa at madulas yung sahig sa labas ng CR. Please advise.,safety_security,safety_security-5
+Broken cabinet door,"Hello! sira po yung pinto ng cabinet ko, natanggal yung bisagra. Please advise.",maintenance_repairs,maintenance_repairs-1
+Help po,"Hi, just reporting that mahina po ang tulo ng tubig sa shower tuwing umaga.",plumbing_water_emergency,plumbing_water_emergency-4
+Help po,I would like to renew my contract for another six months.,administrative_leasing_concern,administrative_leasing_concern-0
+Refund of deposit,"Hi, just reporting that kailan po marerefund yung security deposit ko.",billing_payment_concern,billing_payment_concern-10
+Help po,Hello! the outlet beside my bed has no power. Please advise.,electrical_issue,electrical_issue-0
+Shower,"Hi, just reporting that yung shower namin tumutulo.",plumbing_water_emergency,plumbing_water_emergency-tl-3-0
+Guard not at post,"Good morning, walang guard sa entrance kagabi mga 11 PM. Pakicheck po.",security_concern,security_concern-6
+Advance payment,"Hello! I want to pay two months in advance, how do I do that. Please advise.",billing_payment_concern,billing_payment_concern-8
+Ref sa kusina,"Ma'am/Sir, ref sa kusina, hindi gumagana. Sana maayos agad.",facilities_amenities,facilities_amenities-tl-2-1
+Broken cabinet door,"Room 204 here. sira po yung pinto ng cabinet ko, natanggal yung bisagra.",maintenance_repairs,maintenance_repairs-1
+Gate access card,"Hi, just reporting that my access card for the gate stopped working.",security_concern,security_concern-12
+Need repainting,"Hello po, the walls of our room need repainting. Thank you.",maintenance_repairs,maintenance_repairs-9
+Update emergency contact,Papalitan ko po yung emergency contact ko. Kailan po pwede maayos?,administrative_leasing_concern,administrative_leasing_concern-7
+Stolen package,"Hello po, nawala po yung parcel ko sa front desk. Thank you.",security_concern,security_concern-10
+Unsafe rooftop access,"Hi admin, the rooftop door is unlocked and there is no railing.",safety_security,safety_security-11
+Rooftop,"Ma'am/Sir, rooftop should have a bike rack. Sana maayos agad.",suggestion_feedback,suggestion_feedback-en-1-2
+CCTV camera,Good evening po. CCTV camera was stolen. Salamat!,security_concern,security_concern-en-4-5
+Help po,My roommate takes loud phone calls at 2 AM po.,noise_roommate_concern,noise_roommate_concern-7
+My water bill,My water bill has an extra penalty since yesterday.,billing_payment_concern,billing_payment_concern-en-3-4

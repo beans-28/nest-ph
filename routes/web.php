@@ -515,6 +515,7 @@ Route::middleware(['auth', 'tenant', 'movein.check', 'moveout.check', 'delinquen
 
     Route::get('/my/tickets', [TenantTicketController::class, 'page'])->name('tenant.tickets');
     Route::post('/my/tickets', [TenantTicketController::class, 'store']);
+    Route::post('/my/tickets/suggest-category', [TenantTicketController::class, 'suggestCategory'])->middleware('throttle:60,1');
     Route::post('/my/tickets/{ticket}/reply', [TenantTicketController::class, 'reply']);
 
     Route::post('/reviews', [ReviewController::class, 'store'])->name('reviews.store');

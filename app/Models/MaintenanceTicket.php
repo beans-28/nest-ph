@@ -158,6 +158,8 @@ class MaintenanceTicket extends Model
         'report_reason',
         'title',
         'category',
+        'suggested_category',
+        'suggestion_confidence',
         'description',
         'attachment_paths',
         'priority',

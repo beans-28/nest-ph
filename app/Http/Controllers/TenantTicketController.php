@@ -6,6 +6,7 @@ use App\Models\MaintenanceTicket;
 use App\Models\Tenant;
 use App\Models\TicketReply;
 use App\Services\EmergencyDispatcher;
+use App\Services\TicketCategorySuggester;
 use Illuminate\Http\JsonResponse;
 use Illuminate\Http\Request;
 use Illuminate\Validation\Rule;
@@ -81,6 +82,12 @@ class TenantTicketController extends Controller
             'report_reason.required' => 'Please select a reason for the report.',
         ]);
 
+        // Record what the ML model would have picked, to compare with the
+        // tenant's final choice. Tenant reports use their own form.
+        $suggestion = $data['category'] === 'tenant_report'
+            ? null
+            : TicketCategorySuggester::suggestForForm($data['title'], $data['description']);
+
         $paths = [];
         foreach ($request->file('attachment', []) as $file) {
             $paths[] = $file->store('ticket-attachments', 'public');
@@ -91,6 +98,8 @@ class TenantTicketController extends Controller
             'bed_id' => $tenant->activeContract?->bed_id,
             'title' => $data['title'],
             'category' => $data['category'],
+            'suggested_category' => $suggestion['category'] ?? null,
+            'suggestion_confidence' => $suggestion['confidence'] ?? null,
             'description' => $data['description'],
             'attachment_paths' => $paths ?: null,
             'reported_tenant_id' => $data['reported_tenant_id'] ?? null,
@@ -111,6 +120,27 @@ class TenantTicketController extends Controller
                 : "Ticket #{$ticket->id} submitted successfully. You can track its status here.",
             'emergency' => $emergency,
             'ticket' => $this->transform($ticket->fresh(), $tenant),
+        ]);
+    }
+
+    /**
+     * Live ML suggestion while the tenant types in the Add New Ticket form.
+     * Returns the guessed concern type, or nulls when there's too little
+     * text to go on.
+     */
+    public function suggestCategory(Request $request): JsonResponse
+    {
+        $data = $request->validate([
+            'title' => ['nullable', 'string', 'max:150'],
+            'description' => ['nullable', 'string', 'max:2000'],
+        ]);
+
+        $suggestion = TicketCategorySuggester::suggestForForm($data['title'] ?? '', $data['description'] ?? '');
+
+        return response()->json([
+            'category' => $suggestion['category'] ?? null,
+            'label' => $suggestion ? MaintenanceTicket::CATEGORIES[$suggestion['category']] : null,
+            'confidence' => $suggestion['confidence'] ?? null,
         ]);
     }
 

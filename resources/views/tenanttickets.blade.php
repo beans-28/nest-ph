@@ -126,6 +126,21 @@
   .add-tile span{ font-size:10.5px; font-weight:600; }
   .photo-hint{ font-size:11px; color:var(--text-light); margin-top:8px; }
 
+  /* ML suggestion: the concern type filled in from what the tenant typed. */
+  .ml-hint{ display:flex; align-items:flex-start; gap:6px; font-size:12px; color:var(--text-mid); margin:7px 0 0; line-height:1.45; }
+  .ml-hint:empty{ margin:0; }
+  .ml-hint svg{ width:14px; height:14px; flex-shrink:0; margin-top:1px; color:var(--green-accent); }
+  .ml-hint strong{ color:var(--green-accent); }
+  /* Border only (no fill), so it never reads like the readonly Room field. */
+  .fld select{ transition:border-color .3s ease; }
+  .fld select.ml-filled{ border-color:var(--green-accent); }
+  @media (prefers-reduced-motion:reduce){ .fld select{ transition:none; } }
+  /* Safety steps shown inline when the suggestion is an emergency type, so
+     typing isn't interrupted by the pop-up. */
+  .ml-safety{ margin-top:10px; background:#fdf1f0; border:1px solid #f2cfcc; border-radius:9px; padding:10px 13px; }
+  .ml-safety strong{ display:block; font-size:12.5px; color:#b42318; margin-bottom:4px; }
+  .ml-safety ol{ margin:0; padding-left:18px; font-size:12.5px; line-height:1.5; color:#26302a; }
+
   .modal-error{ display:none; background:var(--red-bg); border:1px solid #f2cfcc; color:var(--red); border-radius:8px; padding:10px 13px; font-size:12.5px; margin-bottom:14px; }
   .modal-error.visible{ display:block; }
   .modal-actions{ display:flex; gap:10px; margin-top:20px; }
@@ -203,13 +218,35 @@
       <div class="modal-error" id="formError"></div>
 
       <div class="fld">
+        <label for="roomDisplay" id="roomLabel">Room</label>
+        <input type="text" id="roomDisplay" value="{{ $roomNo ?? '—' }}" readonly>
+      </div>
+
+      <div class="fld">
+        <label for="subjectInput">Subject</label>
+        <input type="text" id="subjectInput" placeholder="Enter concern....">
+      </div>
+
+      <div class="fld">
+        <label for="detailsInput">Details</label>
+        <textarea id="detailsInput" placeholder="Enter details....."></textarea>
+      </div>
+
+      {{-- Below the text fields on purpose: the ML suggestion fills this in
+           from what the tenant wrote, right where they are looking. --}}
+      <div class="fld">
         <label for="concernType">Concern Type</label>
-        <select id="concernType">
+        <select id="concernType" aria-describedby="mlHint">
           <option value="">Select concern type...</option>
           @foreach($categories as $key => $label)
             <option value="{{ $key }}">{{ $label }}</option>
           @endforeach
         </select>
+        <p class="ml-hint" id="mlHint" role="status"></p>
+        <div class="ml-safety" id="mlSafety" hidden>
+          <strong id="mlSafetyTitle"></strong>
+          <ol id="mlSafetySteps"></ol>
+        </div>
       </div>
 
       <div id="reportFields" hidden>
@@ -232,21 +269,6 @@
           </select>
         </div>
         <p class="report-privacy">Only staff will see this report. The tenant won't be told who filed it.</p>
-      </div>
-
-      <div class="fld">
-        <label for="roomDisplay" id="roomLabel">Room</label>
-        <input type="text" id="roomDisplay" value="{{ $roomNo ?? '—' }}" readonly>
-      </div>
-
-      <div class="fld">
-        <label for="subjectInput">Subject</label>
-        <input type="text" id="subjectInput" placeholder="Enter concern....">
-      </div>
-
-      <div class="fld">
-        <label for="detailsInput">Details</label>
-        <textarea id="detailsInput" placeholder="Enter details....."></textarea>
       </div>
 
       <div class="fld">
@@ -499,6 +521,7 @@
     $('reportedTenantSelect').value = '';
     $('reportReasonSelect').value = '';
     updateReportFields();
+    resetSuggestion();
     $('formError').classList.remove('visible');
     $('formState').style.display = 'block';
     $('successState').classList.remove('active');
@@ -513,6 +536,102 @@
     $('roomLabel').textContent = isReport ? 'Your room' : 'Room';
   }
   $('concernType').addEventListener('change', updateReportFields);
+
+  // ML suggestion: as the tenant types the subject/details, a Naive Bayes
+  // model on the server guesses the concern type and fills in the dropdown.
+  // Once the tenant picks a type by hand, we never override it (picking
+  // "Select concern type..." again hands control back to the suggestion).
+  // Weak guesses are dropped on the server, so no suggestion = "not sure".
+  let pickedByHand = false;
+  let suggestTimer = null;
+  let suggestSeq = 0;
+  let lastSuggestText = '';
+  let suggestedCategory = '';
+  // Outline tag icon, same stroke style as the page's other icons.
+  const TAG_ICON = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.6 13.4l-7.2 7.2a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg>';
+
+  // Clears the suggestion (and the type it filled in, unless the tenant chose it).
+  function clearSuggestion(){
+    if(!pickedByHand && suggestedCategory && $('concernType').value === suggestedCategory){
+      $('concernType').value = '';
+      updateReportFields();
+    }
+    suggestedCategory = '';
+    $('mlHint').textContent = '';
+    $('mlSafety').hidden = true;
+    $('concernType').classList.remove('ml-filled');
+  }
+
+  function resetSuggestion(){
+    suggestSeq++;
+    clearTimeout(suggestTimer);
+    clearSuggestion();
+    pickedByHand = false;
+    lastSuggestText = '';
+  }
+
+  function queueSuggestion(){
+    if(pickedByHand) return;
+    clearTimeout(suggestTimer);
+    suggestTimer = setTimeout(fetchSuggestion, 450);
+  }
+
+  function showInlineSafety(category){
+    const g = SAFETY[category];
+    $('mlSafety').hidden = !g;
+    if(!g) return;
+    shownSafety.add(category); // seen here, so don't pop the modal for it again
+    $('mlSafetyTitle').textContent = g.title;
+    $('mlSafetySteps').innerHTML = g.steps.map(t => `<li>${esc(t)}</li>`).join('');
+  }
+
+  async function fetchSuggestion(){
+    if(pickedByHand) return;
+    const title = $('subjectInput').value.trim();
+    const description = $('detailsInput').value.trim();
+    const text = `${title} ${description}`.trim();
+    if(text.length < 8){ // text cleared or too short: drop the old guess
+      suggestSeq++;
+      lastSuggestText = '';
+      clearSuggestion();
+      return;
+    }
+    if(text === lastSuggestText) return;
+    lastSuggestText = text;
+    const seq = ++suggestSeq;
+    let res;
+    try {
+      res = await api('/my/tickets/suggest-category', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ title, description }),
+      });
+    } catch(e){ return; /* suggestion is optional; the tenant can still pick by hand */ }
+    if(seq !== suggestSeq || pickedByHand) return; // stale, or tenant chose already
+    if(!res.category || res.category === 'tenant_report'){ clearSuggestion(); return; }
+    if(res.category === suggestedCategory) return; // same guess: don't re-announce
+    suggestedCategory = res.category;
+    $('concernType').value = res.category;
+    $('concernType').classList.add('ml-filled');
+    updateReportFields();
+    $('mlHint').innerHTML = `${TAG_ICON}<span>Suggested from what you wrote: <strong>${esc(res.label)}</strong>. Not right? Pick another type.</span>`;
+    showInlineSafety(res.category);
+  }
+
+  $('subjectInput').addEventListener('input', queueSuggestion);
+  $('detailsInput').addEventListener('input', queueSuggestion);
+  $('concernType').addEventListener('change', () => {
+    clearTimeout(suggestTimer);
+    suggestSeq++;
+    $('mlHint').textContent = '';
+    $('mlSafety').hidden = true;
+    $('concernType').classList.remove('ml-filled');
+    suggestedCategory = '';
+    // Back to "Select concern type...": let the suggestion take over again.
+    pickedByHand = $('concernType').value !== '';
+    lastSuggestText = '';
+    if(!pickedByHand) queueSuggestion();
+  });
 
   // Emergency concern types: show what to do right now before the form.
   const SAFETY = @json($safetyGuidance);
